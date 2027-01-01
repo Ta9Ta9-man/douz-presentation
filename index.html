@@ -1317,7 +1317,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   }
   function fitImages(slide){
     if(!slide) return;
-    var maxH = isPhone() ? Math.max(120, window.innerHeight*0.44) : 260;
+    var maxH = isPhone() ? Math.max(120, window.innerHeight*0.44) : 200;
     [].slice.call(slide.querySelectorAll('.ph')).forEach(function(ph){
       var img=ph.querySelector('img');
       if(!img) return;
