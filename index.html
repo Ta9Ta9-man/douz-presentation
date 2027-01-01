@@ -1442,7 +1442,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   prep(slides[idx]);
   requestAnimationFrame(function(){ requestAnimationFrame(function(){
     slides[idx].classList.add('active');
-    setTimeout(function(){ fitPhoneSlide(slides[idx]); }, 60);
+    setTimeout(function(){ fitPhoneSlide(slides[idx]); }, 300);
     pbar.style.width=(h/n*100)+'%';
     cur.textContent=pad(h);
     hud.classList.toggle('darkmode', slides[idx].classList.contains('dark'));
