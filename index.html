@@ -1305,7 +1305,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
       var sh=slide.scrollHeight, ch=slide.clientHeight;
       if(sh > ch + 2){
         var z=ch/sh;
-        if(z < 0.62) z=0.62;
+        if(z < 0.5) z=0.5;
         slide.style.zoom=String(z);
       }
     });
@@ -1442,7 +1442,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   prep(slides[idx]);
   requestAnimationFrame(function(){ requestAnimationFrame(function(){
     slides[idx].classList.add('active');
-    fitPhoneSlide(slides[idx]);
+    setTimeout(function(){ fitPhoneSlide(slides[idx]); }, 60);
     pbar.style.width=(h/n*100)+'%';
     cur.textContent=pad(h);
     hud.classList.toggle('darkmode', slides[idx].classList.contains('dark'));
