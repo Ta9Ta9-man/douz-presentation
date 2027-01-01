@@ -89,9 +89,9 @@ h2 em{font-style:normal;color:var(--clay)}
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start;flex:1;min-height:0}
 .cols.c60{grid-template-columns:1.15fr .85fr}
 .cols.c40{grid-template-columns:.85fr 1.15fr}
-.stack{display:flex;flex-direction:column;gap:22px;min-height:0}
+.stack{display:flex;flex-direction:column;gap:22px;min-height:0;flex-shrink:0}
 
-.card{background:#fffaf0;border:1px solid rgba(189,143,62,.38);border-radius:18px;padding:24px 28px;box-shadow:0 22px 44px -30px rgba(28,42,40,.5);transition:transform .5s cubic-bezier(.16,1,.3,1),box-shadow .5s,border-color .5s,background .5s}
+.card{background:#fffaf0;border:1px solid rgba(189,143,62,.38);border-radius:18px;padding:24px 28px;box-shadow:0 22px 44px -30px rgba(28,42,40,.5);transition:transform .5s cubic-bezier(.16,1,.3,1),box-shadow .5s,border-color .5s,background .5s;flex-shrink:0}
 .card:hover{transform:translateY(-7px);border-color:var(--gold);box-shadow:0 30px 52px -26px rgba(28,42,40,.55);background:#fffdf6}
 .card h3{font-family:"Scheherazade",serif;font-weight:700;font-size:36px;line-height:1.25;margin:0 0 8px;color:#17322c}
 .card p{font-size:23px;line-height:1.75;margin:0;color:#413d34}
@@ -147,8 +147,8 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
 .toc-item .pg{font-size:18px;color:var(--clay);font-weight:600;border:1.5px solid rgba(174,77,41,.35);border-radius:999px;padding:4px 14px;white-space:nowrap}
 
 /* ============ ID CARD ============ */
-.idcard{background:#fffaf0;border:1px solid rgba(189,143,62,.45);border-radius:22px;padding:10px 0;box-shadow:0 26px 50px -32px rgba(28,42,40,.55);overflow:hidden;position:relative}
-.idcard .row{display:flex;gap:20px;padding:10px 24px;border-bottom:1px dashed rgba(189,143,62,.35);font-size:21px;line-height:1.5}
+.idcard{background:#fffaf0;border:1px solid rgba(189,143,62,.45);border-radius:22px;padding:10px 0;box-shadow:0 26px 50px -32px rgba(28,42,40,.55);overflow:hidden;position:relative;flex-shrink:0}
+.idcard .row{display:flex;gap:20px;padding:8px 20px;border-bottom:1px dashed rgba(189,143,62,.35);font-size:19px;line-height:1.45}
 .idcard .row:last-child{border-bottom:0}
 .idcard .row .k{color:var(--muted);min-width:200px;font-size:21px}
 .idcard .row .v{color:#1f2e2a;font-weight:600}
@@ -1212,7 +1212,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">المجلة — العدد 01</p>
-    <div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">جانفي 2027</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">مجلة «شموع» — العدد 01</span></div><div class="idcard r"><div class="row"><span class="k">المدير المسؤول</span><span class="v">عز الدين بن الطيب</span></div><div class="row"><span class="k">رئيس التحرير</span><span class="v">عبدالله بن مرزوق</span></div><div class="row"><span class="k">التدقيق</span><span class="v">د. أحمد البخاري الشتوي</span></div><div class="row"><span class="k">المنسق</span><span class="v">حسن مبارك</span></div><div class="row"><span class="k">هيئة التحرير</span><span class="v">د. محمد الأحول، د. إدريس جرادات، الحمروني الحمروني، علي بالطيب، الحافظ جمعة</span></div><div class="row"><span class="k">التصميم</span><span class="v">منال بريغي</span></div><div class="row"><span class="k">البريد</span><span class="v">choumouaapoesie@gmail.com</span></div></div><div class="stack"><figure class="ph r" style="aspect-ratio:0.7717;max-height:320px"><img src="assets/pg/pg75_1.webp" alt="المجلة" decoding="async"><figcaption>المجلة</figcaption></figure></div>
+    <div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">جانفي 2027</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">مجلة «شموع» — العدد 01</span></div><div class="idcard r"><div class="row"><span class="k">المدير المسؤول</span><span class="v">عز الدين بن الطيب</span></div><div class="row"><span class="k">رئيس التحرير</span><span class="v">عبدالله بن مرزوق</span></div><div class="row"><span class="k">التدقيق</span><span class="v">د. أحمد البخاري الشتوي</span></div><div class="row"><span class="k">المنسق</span><span class="v">حسن مبارك</span></div><div class="row"><span class="k">هيئة التحرير</span><span class="v">د. محمد الأحول، د. إدريس جرادات، الحمروني الحمروني، علي بالطيب، الحافظ جمعة</span></div><div class="row"><span class="k">التصميم</span><span class="v">منال بريغي</span></div><div class="row"><span class="k">البريد</span><span class="v">choumouaapoesie@gmail.com</span></div></div><div class="stack"><figure class="ph r" style="aspect-ratio:0.7717;max-height:200px"><img src="assets/pg/pg75_1.webp" alt="المجلة" decoding="async"><figcaption>المجلة</figcaption></figure></div>
   </div>
   <span class="src">صفحة 75 / 75</span>
 </section>n<section class="slide dark cover" data-t="slide">
@@ -1321,19 +1321,21 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
     [].slice.call(slide.querySelectorAll('.ph')).forEach(function(ph){
       var img=ph.querySelector('img');
       if(!img) return;
+      var inlineMax = parseInt(ph.style.maxHeight) || 0;
+      var localMax = (inlineMax > 0) ? Math.min(maxH, inlineMax) : maxH;
       var apply=function(){
         if(!img.naturalWidth || !img.naturalHeight) return;
         var avail = ph.parentElement ? ph.parentElement.clientWidth : 0;
         if(avail < 40) avail = slide.clientWidth || 300;
         var aspect = img.naturalWidth / img.naturalHeight;
         var w, h;
-        if(avail / aspect <= maxH){ w = avail; h = avail / aspect; }
-        else { h = maxH; w = maxH * aspect; }
+        if(avail / aspect <= localMax){ w = avail; h = avail / aspect; }
+        else { h = localMax; w = localMax * aspect; }
         if(w > avail){ w = avail; h = avail / aspect; }
         ph.style.width = Math.round(w) + 'px';
         ph.style.height = Math.round(h) + 'px';
         ph.style.maxWidth = '100%';
-        ph.style.maxHeight = maxH + 'px';
+        ph.style.maxHeight = localMax + 'px';
       };
       if(img.complete && img.naturalWidth) apply();
       else img.addEventListener('load', apply, {once:true});
