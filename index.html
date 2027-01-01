@@ -46,6 +46,11 @@ body{font-family:"Segoe UI","Tahoma","Arial",sans-serif;-webkit-font-smoothing:a
 .slide.dark .eyebrow .num{color:var(--gold-l);border-color:rgba(230,194,124,.5)}
 .slide.dark h2{color:#fbf4e3}
 .slide.dark .card{background:rgba(247,240,225,.06);border-color:rgba(230,194,124,.32);color:#f3ecda;box-shadow:none}
+.slide.dark .card h3{color:#fbf4e3}
+.slide.dark .card p{color:#e9e0cc}
+.slide.dark .card .tag{color:var(--gold-l)}
+.slide.dark .small{color:#c9bfab}
+.slide.dark .src{color:rgba(247,240,225,.7)}
 .slide.dark .lead,.slide.dark p{color:#e9e0cc}
 .slide.dark ul.list li{color:#e6dcc5}
 .slide.dark .card.papercard{background:#f7f0e1;color:#1c2a28;border-color:rgba(189,143,62,.6)}
@@ -102,8 +107,8 @@ ul.list li b{color:#17322c}
 ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;color:var(--clay);background:rgba(174,77,41,.08);border-radius:8px;padding:1px 10px;margin-left:8px;display:inline-block;direction:ltr}
 
 /* figures */
-.ph{margin:0;position:relative;border-radius:16px;overflow:hidden;background:#1c2a28;border:1px solid rgba(189,143,62,.5);box-shadow:0 26px 50px -28px rgba(10,25,22,.7)}
-.ph img{display:block;width:100%;height:100%;object-fit:contain;transition:transform 1.1s cubic-bezier(.16,1,.3,1)}
+.ph{margin:0 auto;position:relative;border-radius:16px;overflow:hidden;background:#1c2a28;border:1px solid rgba(189,143,62,.5);box-shadow:0 26px 50px -28px rgba(10,25,22,.7);display:block;width:100%;max-width:100%;height:auto;max-height:320px}
+.ph img{display:block;max-width:100%;max-height:320px;width:auto;height:auto;object-fit:contain;transition:transform 1.1s cubic-bezier(.16,1,.3,1)}
 .ph:hover img{transform:scale(1.06)}
 .ph figcaption{position:absolute;right:0;left:0;bottom:0;padding:26px 18px 10px;font-size:19px;color:#f7f0e1;background:linear-gradient(to top,rgba(8,22,19,.92),rgba(8,22,19,0));text-align:right}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
@@ -183,7 +188,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
 /* ============ QUOTE ============ */
 .quote{background:linear-gradient(140deg,#123b33,#1b5548);color:#f7f0e1;border-radius:22px;padding:40px 44px;position:relative;overflow:hidden;border:1px solid rgba(230,194,124,.4);box-shadow:0 30px 60px -34px rgba(8,25,21,.8)}
 .quote::before{content:"”";position:absolute;left:26px;top:-30px;font-family:"Scheherazade",serif;font-size:240px;color:rgba(230,194,124,.16);line-height:1}
-.quote p{font-family:"Scheherazade",serif;font-size:52px;line-height:1.55;margin:0 0 16px;color:#fbf4e3;position:relative}
+.quote p{font-family:"Scheherazade",serif;font-size:40px;line-height:1.5;margin:0 0 12px;color:#fbf4e3;position:relative}
 .quote cite{font-style:normal;font-size:22px;color:var(--gold-l)}
 
 /* ============ PILLARS / MINI CARDS ============ */
@@ -278,9 +283,8 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   ul.list li{font-size:16px;line-height:1.65;padding-right:24px}
   ul.list li::before{top:11px;width:8px;height:8px;right:3px}
   ul.list li .tm{font-size:14px;padding:0 7px;margin-left:4px}
-  .ph{border-radius:12px;height:auto!important;max-height:44vh}
-  .ph img{height:auto;max-height:44vh;width:100%;object-fit:contain}
-  .ph img[style*="contain"]{object-fit:contain!important;height:22vh!important;padding:10px!important}
+  .ph{border-radius:12px;height:auto!important;max-height:none}
+  .ph img{height:auto;max-height:44vh;width:auto;max-width:100%;object-fit:contain}
   .ph figcaption{font-size:13px;padding:18px 12px 8px}
   .grid2{gap:10px}
   .grid4,.gallery{grid-template-columns:1fr 1fr;gap:10px}
@@ -335,7 +339,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   /* quote */
   .quote{padding:20px 18px 18px;border-radius:16px}
   .quote::before{font-size:130px;top:-14px;left:10px}
-  .quote p{font-size:26px;line-height:1.6;margin-bottom:10px}
+  .quote p{font-size:20px;line-height:1.55;margin-bottom:8px}
   .quote cite{font-size:15px}
   /* pillars */
   .pillars{grid-template-columns:1fr 1fr;gap:10px}
@@ -469,7 +473,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">صور توثيقية من الجلسة العامة العادية</p>
-    <div class="grid2"><figure class="ph r" style="height:260px"><img src="assets/pg/pg04_1.webp" alt="صورة من الجلسة العامة العادية — 07 فيفري 2026" loading="lazy" decoding="async"><figcaption>صورة من الجلسة العامة العادية — 07 فيفري 2026</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg04_2.webp" alt="صورة من الجلسة العامة العادية — 07 فيفري 2026" loading="lazy" decoding="async"><figcaption>صورة من الجلسة العامة العادية — 07 فيفري 2026</figcaption></figure></div><div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">07 فيفري 2026 — 10:00 — دار المسرح بدوز</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">الجلسة العامة العادية</span></div>
+    <div class="grid2"><figure class="ph r" style="aspect-ratio:1.4565;max-height:320px"><img src="assets/pg/pg04_1.webp" alt="صورة من الجلسة العامة العادية — 07 فيفري 2026" decoding="async"><figcaption>صورة من الجلسة العامة العادية — 07 فيفري 2026</figcaption></figure><figure class="ph r" style="aspect-ratio:1.6395;max-height:320px"><img src="assets/pg/pg04_2.webp" alt="صورة من الجلسة العامة العادية — 07 فيفري 2026" decoding="async"><figcaption>صورة من الجلسة العامة العادية — 07 فيفري 2026</figcaption></figure></div><div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">07 فيفري 2026 — 10:00 — دار المسرح بدوز</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">الجلسة العامة العادية</span></div>
   </div>
   <span class="src">صفحة 4 / 75</span>
 </section>n<section class="slide" data-t="rise">
@@ -604,7 +608,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">صور من التظاهرة</p>
-    <div class="grid2"><figure class="ph r" style="height:260px"><img src="assets/pg/pg16_5.webp" alt="صورة من ليالي قصر غيلان للتراث" loading="lazy" decoding="async"><figcaption>صورة من ليالي قصر غيلان للتراث</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg16_6.webp" alt="صورة من ليالي قصر غيلان للتراث" loading="lazy" decoding="async"><figcaption>صورة من ليالي قصر غيلان للتراث</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg16_7.webp" alt="صورة من ليالي قصر غيلان للتراث" loading="lazy" decoding="async"><figcaption>صورة من ليالي قصر غيلان للتراث</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg16_8.webp" alt="صورة من ليالي قصر غيلان للتراث" loading="lazy" decoding="async"><figcaption>صورة من ليالي قصر غيلان للتراث</figcaption></figure></div>
+    <div class="grid2"><figure class="ph r" style="aspect-ratio:1.4134;max-height:320px"><img src="assets/pg/pg16_5.webp" alt="صورة من ليالي قصر غيلان للتراث" decoding="async"><figcaption>صورة من ليالي قصر غيلان للتراث</figcaption></figure><figure class="ph r" style="aspect-ratio:1.4988;max-height:320px"><img src="assets/pg/pg16_6.webp" alt="صورة من ليالي قصر غيلان للتراث" decoding="async"><figcaption>صورة من ليالي قصر غيلان للتراث</figcaption></figure><figure class="ph r" style="aspect-ratio:1.4988;max-height:320px"><img src="assets/pg/pg16_7.webp" alt="صورة من ليالي قصر غيلان للتراث" decoding="async"><figcaption>صورة من ليالي قصر غيلان للتراث</figcaption></figure><figure class="ph r" style="aspect-ratio:1.4988;max-height:320px"><img src="assets/pg/pg16_8.webp" alt="صورة من ليالي قصر غيلان للتراث" decoding="async"><figcaption>صورة من ليالي قصر غيلان للتراث</figcaption></figure></div>
   </div>
   <span class="src">صفحة 16 / 75</span>
 </section>n<section class="slide" data-t="rise">
@@ -615,7 +619,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">صور من موقع قصر غيلان</p>
-    <div class="grid2"><figure class="ph r" style="height:260px"><img src="assets/pg/pg17_1.webp" alt="من أطلال قصر غيلان — البوابة الحجرية" loading="lazy" decoding="async"><figcaption>من أطلال قصر غيلان — البوابة الحجرية</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg17_2.webp" alt="قصر غيلان — العراقة والصحراء" loading="lazy" decoding="async"><figcaption>قصر غيلان — العراقة والصحراء</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg17_3.webp" alt="لقاء توثيقي مع أحد أهالي المنطقة" loading="lazy" decoding="async"><figcaption>لقاء توثيقي مع أحد أهالي المنطقة</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg17_4.webp" alt="صورة من التراث: الخبز التقليدي" loading="lazy" decoding="async"><figcaption>صورة من التراث: الخبز التقليدي</figcaption></figure></div><p class="small r">قصر غيلان: موقع أثري وتراثي بمعتمدية دوز الشمالية، احتضن فعاليات التظاهرة.</p>
+    <div class="grid2"><figure class="ph r" style="aspect-ratio:1.4993;max-height:320px"><img src="assets/pg/pg17_1.webp" alt="من أطلال قصر غيلان — البوابة الحجرية" decoding="async"><figcaption>من أطلال قصر غيلان — البوابة الحجرية</figcaption></figure><figure class="ph r" style="aspect-ratio:0.7500;max-height:320px"><img src="assets/pg/pg17_2.webp" alt="قصر غيلان — العراقة والصحراء" decoding="async"><figcaption>قصر غيلان — العراقة والصحراء</figcaption></figure><figure class="ph r" style="aspect-ratio:1.4993;max-height:320px"><img src="assets/pg/pg17_3.webp" alt="لقاء توثيقي مع أحد أهالي المنطقة" decoding="async"><figcaption>لقاء توثيقي مع أحد أهالي المنطقة</figcaption></figure><figure class="ph r" style="aspect-ratio:1.4988;max-height:320px"><img src="assets/pg/pg17_4.webp" alt="صورة من التراث: الخبز التقليدي" decoding="async"><figcaption>صورة من التراث: الخبز التقليدي</figcaption></figure></div>
   </div>
   <span class="src">صفحة 17 / 75</span>
 </section>n<section class="slide dark" data-t="zoom">
@@ -637,7 +641,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">تغطية وطنية للتظاهرة</p>
-    <div class="grid2"><div class="card r"><span class="tag">وكالة تونس أفريقيا للأنباء (TAP)</span><h3>اختتام «ليالي قصر غيلان للشعر الشعبي»</h3><p>اختتمت الأحد 10 ماي 2026 تظاهرة «ليالي قصر غيلان للشعر الشعبي» التي تنظّمها جمعية مهرجان دوز الدولي للشعر الشعبي في إطار الاحتفال بشهر التراث في دورته 35</p></div><div class="card r"><span class="tag">Le Temps Dimanche — 10 ماي 2026</span><h3>Ksar Ghilane célèbre le Mois du patrimoine</h3><p>الصفحة 7 — الحياة الثقافية — 08 إلى 10 ماي 2026</p></div></div><div class="stack"><figure class="ph r" style="height:360px"><img src="assets/pg/pg19_2.webp" alt="من أجواء التظاهرة بقصر غيلان" loading="lazy" decoding="async"><figcaption>من أجواء التظاهرة بقصر غيلان</figcaption></figure></div>
+    <div class="grid2"><div class="card r"><span class="tag">وكالة تونس أفريقيا للأنباء (TAP)</span><h3>اختتام «ليالي قصر غيلان للشعر الشعبي»</h3><p>اختتمت الأحد 10 ماي 2026 تظاهرة «ليالي قصر غيلان للشعر الشعبي» التي تنظّمها جمعية مهرجان دوز الدولي للشعر الشعبي في إطار الاحتفال بشهر التراث في دورته 35</p></div><div class="card r"><span class="tag">Le Temps Dimanche — 10 ماي 2026</span><h3>Ksar Ghilane célèbre le Mois du patrimoine</h3><p>الصفحة 7 — الحياة الثقافية — 08 إلى 10 ماي 2026</p></div></div><div class="stack"><figure class="ph r" style="aspect-ratio:0.8982;max-height:320px"><img src="assets/pg/pg19_2.webp" alt="من أجواء التظاهرة بقصر غيلان" decoding="async"><figcaption>من أجواء التظاهرة بقصر غيلان</figcaption></figure></div>
   </div>
   <span class="src">صفحة 19 / 75</span>
 </section>n<section class="slide" data-t="flip">
@@ -703,7 +707,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">الصور التوثيقية للتظاهرة</p>
-    <div class="grid2"><figure class="ph r" style="height:260px"><img src="assets/pg/pg24_1.webp" alt="لافتة التظاهرة — قصر غيلان 08-09-10 ماي 2026" loading="lazy" decoding="async"><figcaption>لافتة التظاهرة — قصر غيلان 08-09-10 ماي 2026</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg24_2.webp" alt="«جمعية مهرجان دوز الدولي للشعر الشعبي ترحب بضيوفها الكرام»" loading="lazy" decoding="async"><figcaption>«جمعية مهرجان دوز الدولي للشعر الشعبي ترحب بضيوفها الكرام»</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg24_3.webp" alt="تغطية إعلامية وتصويرية لفعاليات التظاهرة" loading="lazy" decoding="async"><figcaption>تغطية إعلامية وتصويرية لفعاليات التظاهرة</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg24_4.webp" alt="لافتة إرشادية بأحد مداخل قصر غيلان" loading="lazy" decoding="async"><figcaption>لافتة إرشادية بأحد مداخل قصر غيلان</figcaption></figure></div>
+    <div class="grid2"><figure class="ph r" style="aspect-ratio:2.2222;max-height:320px"><img src="assets/pg/pg24_1.webp" alt="لافتة التظاهرة — قصر غيلان 08-09-10 ماي 2026" decoding="async"><figcaption>لافتة التظاهرة — قصر غيلان 08-09-10 ماي 2026</figcaption></figure><figure class="ph r" style="aspect-ratio:0.7500;max-height:320px"><img src="assets/pg/pg24_2.webp" alt="«جمعية مهرجان دوز الدولي للشعر الشعبي ترحب بضيوفها الكرام»" decoding="async"><figcaption>«جمعية مهرجان دوز الدولي للشعر الشعبي ترحب بضيوفها الكرام»</figcaption></figure><figure class="ph r" style="aspect-ratio:0.7500;max-height:320px"><img src="assets/pg/pg24_3.webp" alt="تغطية إعلامية وتصويرية لفعاليات التظاهرة" decoding="async"><figcaption>تغطية إعلامية وتصويرية لفعاليات التظاهرة</figcaption></figure><figure class="ph r" style="aspect-ratio:2.2222;max-height:320px"><img src="assets/pg/pg24_4.webp" alt="لافتة إرشادية بأحد مداخل قصر غيلان" decoding="async"><figcaption>لافتة إرشادية بأحد مداخل قصر غيلان</figcaption></figure></div>
   </div>
   <span class="src">صفحة 24 / 75</span>
 </section>n<section class="slide" data-t="zoom">
@@ -739,7 +743,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">الإعلان عن الدورة العاشرة</p>
-    <figure class="ph r" style="height:420px"><img src="assets/pg/pg26_1.webp" alt="الملصق الرسمي: مهرجان دوز الدولي للشعر الشعبي — الدورة العاشرة — 30 أكتوبر إلى 01 نوفمبر 2026" loading="lazy" decoding="async"><figcaption>الملصق الرسمي: مهرجان دوز الدولي للشعر الشعبي — الدورة العاشرة — 30 أكتوبر إلى 01 نوفمبر 2026</figcaption></figure><div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">30 أكتوبر — 01 نوفمبر 2026</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">دوز — تونس</span></div>
+    <figure class="ph r" style="aspect-ratio:0.7069;max-height:320px"><img src="assets/pg/pg26_1.webp" alt="الملصق الرسمي: مهرجان دوز الدولي للشعر الشعبي — الدورة العاشرة — 30 أكتوبر إلى 01 نوفمبر 2026" decoding="async"><figcaption>الملصق الرسمي: مهرجان دوز الدولي للشعر الشعبي — الدورة العاشرة — 30 أكتوبر إلى 01 نوفمبر 2026</figcaption></figure><div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">30 أكتوبر — 01 نوفمبر 2026</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">دوز — تونس</span></div>
   </div>
   <span class="src">صفحة 26 / 75</span>
 </section>n<section class="slide" data-t="rise">
@@ -772,7 +776,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">الدعوة الرسمية للدورة العاشرة</p>
-    <figure class="ph r" style="height:420px"><img src="assets/pg/pg29_1.webp" alt="الدعوة الرسمية: رئيس المهرجان عزالدين بالطيب — مدير المهرجان رمزي بن خليفة" loading="lazy" decoding="async"><figcaption>الدعوة الرسمية: رئيس المهرجان عزالدين بالطيب — مدير المهرجان رمزي بن خليفة</figcaption></figure><div class="idcard r"><div class="row"><span class="k">رئيس المهرجان</span><span class="v">الأستاذ عزالدين بالطيب</span></div><div class="row"><span class="k">مدير المهرجان</span><span class="v">الأستاذ رمزي بن خليفة</span></div></div>
+    <figure class="ph r" style="aspect-ratio:0.7069;max-height:320px"><img src="assets/pg/pg29_1.webp" alt="الدعوة الرسمية: رئيس المهرجان عزالدين بالطيب — مدير المهرجان رمزي بن خليفة" decoding="async"><figcaption>الدعوة الرسمية: رئيس المهرجان عزالدين بالطيب — مدير المهرجان رمزي بن خليفة</figcaption></figure><div class="idcard r"><div class="row"><span class="k">رئيس المهرجان</span><span class="v">الأستاذ عزالدين بالطيب</span></div><div class="row"><span class="k">مدير المهرجان</span><span class="v">الأستاذ رمزي بن خليفة</span></div></div>
   </div>
   <span class="src">صفحة 29 / 75</span>
 </section>n<section class="slide" data-t="flip">
@@ -794,7 +798,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">الدفعة الأولى</p>
-    <div class="grid3"><div class="card r"><span class="tag">الكويت</span><h3>أكرم يوسف أبو الوفاء</h3></div><div class="card r"><span class="tag">السودان</span><h3>آيات الزين</h3></div><div class="card r"><span class="tag">تونس</span><h3>بيّة عبّار</h3></div><div class="card r"><span class="tag">الكويت</span><h3>جابر المطيري</h3></div><div class="card r"><span class="tag">تونس</span><h3>رضا عبداللطيف</h3></div><div class="card r"><span class="tag">ليبيا</span><h3>رمزي محمد علي الحاج</h3></div><div class="card r"><span class="tag">تونس</span><h3>سالم بنمنصور</h3></div><div class="card r"><span class="tag">تونس</span><h3>سعاد اليوسفي</h3></div><div class="card r"><span class="tag">تونس</span><h3>الطاهر لطوفة</h3></div><div class="card r"><span class="tag">تونس</span><h3>الطاهر نبيخة</h3></div></div>
+    <div class="grid4"><div class="card r"><span class="tag">الكويت</span><h3>أكرم يوسف أبو الوفاء</h3></div><div class="card r"><span class="tag">السودان</span><h3>آيات الزين</h3></div><div class="card r"><span class="tag">تونس</span><h3>بيّة عبّار</h3></div><div class="card r"><span class="tag">الكويت</span><h3>جابر المطيري</h3></div><div class="card r"><span class="tag">تونس</span><h3>رضا عبداللطيف</h3></div><div class="card r"><span class="tag">ليبيا</span><h3>رمزي محمد علي الحاج</h3></div><div class="card r"><span class="tag">تونس</span><h3>سالم بنمنصور</h3></div><div class="card r"><span class="tag">تونس</span><h3>سعاد اليوسفي</h3></div><div class="card r"><span class="tag">تونس</span><h3>الطاهر لطوفة</h3></div><div class="card r"><span class="tag">تونس</span><h3>الطاهر نبيخة</h3></div></div>
   </div>
   <span class="src">صفحة 31 / 75</span>
 </section>n<section class="slide dark" data-t="zoom">
@@ -827,7 +831,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">الحضور الإعلامي</p>
-    <div class="stack"><figure class="ph r" style="height:360px"><img src="assets/pg/pg32_1.webp" alt="تغطية صحفية للدورة" loading="lazy" decoding="async"><figcaption>تغطية صحفية للدورة</figcaption></figure><figure class="ph r" style="height:360px"><img src="assets/pg/pg33_1.webp" alt="تغطية إعلامية" loading="lazy" decoding="async"><figcaption>تغطية إعلامية</figcaption></figure></div><p class="small r">الصفحات 32-33: تغطية صحفية للدورة العاشرة.</p>
+    <div class="stack"><figure class="ph r" style="aspect-ratio:0.5719;max-height:320px"><img src="assets/pg/pg32_1.webp" alt="تغطية صحفية للدورة" decoding="async"><figcaption>تغطية صحفية للدورة</figcaption></figure><figure class="ph r" style="aspect-ratio:0.7069;max-height:320px"><img src="assets/pg/pg33_1.webp" alt="تغطية إعلامية" decoding="async"><figcaption>تغطية إعلامية</figcaption></figure></div><p class="small r">الصفحات 32-33: تغطية صحفية للدورة العاشرة.</p>
   </div>
   <span class="src">صفحة 32-33 / 75</span>
 </section>n<section class="slide dark" data-t="rise">
@@ -838,7 +842,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">تغطية إضافية</p>
-    <div class="stack"><figure class="ph r" style="height:360px"><img src="assets/pg/pg34_1.webp" alt="تغطية إضافية" loading="lazy" decoding="async"><figcaption>تغطية إضافية</figcaption></figure></div><div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">الدورة العاشرة — 30 أكتوبر إلى 01 نوفمبر 2026</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">تغطية وطنية</span></div>
+    <div class="stack"><figure class="ph r" style="aspect-ratio:0.6667;max-height:320px"><img src="assets/pg/pg34_1.webp" alt="تغطية إضافية" decoding="async"><figcaption>تغطية إضافية</figcaption></figure></div><div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">الدورة العاشرة — 30 أكتوبر إلى 01 نوفمبر 2026</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">تغطية وطنية</span></div>
   </div>
   <span class="src">صفحة 34 / 75</span>
 </section>n<section class="slide" data-t="zoom">
@@ -849,7 +853,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">الشاعر الصغير — 28 أكتوبر 2026</p>
-    <div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">28 أكتوبر 2026 — 09:30</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">حول البيئة</span></div><ul class="list"><li class="r">مسابقة «الشاعر الصغير» في إطار الدورة العاشرة.</li><li class="r">الموضوع: حول البيئة.</li><li class="r">أجل إيداع الأعمال: 30 سبتمبر 2026.</li><li class="r">قصيدة علي بنباجي (كما وردت في الملف).</li></ul><div class="stack"><figure class="ph r" style="height:360px"><img src="assets/pg/pg35_1.webp" alt="ملصق الشاعر الصغير" loading="lazy" decoding="async"><figcaption>ملصق الشاعر الصغير</figcaption></figure></div>
+    <div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">28 أكتوبر 2026 — 09:30</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">حول البيئة</span></div><ul class="list"><li class="r">مسابقة «الشاعر الصغير» في إطار الدورة العاشرة.</li><li class="r">الموضوع: حول البيئة.</li><li class="r">أجل إيداع الأعمال: 30 سبتمبر 2026.</li><li class="r">قصيدة علي بنباجي (كما وردت في الملف).</li></ul><div class="stack"><figure class="ph r" style="aspect-ratio:0.7265;max-height:320px"><img src="assets/pg/pg35_1.webp" alt="ملصق الشاعر الصغير" decoding="async"><figcaption>ملصق الشاعر الصغير</figcaption></figure></div>
   </div>
   <span class="src">صفحة 35 / 75</span>
 </section>n<section class="slide" data-t="slide">
@@ -860,7 +864,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">ندوة 31 أكتوبر 2026</p>
-    <div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">31 أكتوبر 2026 — 09:30 — دار المسرح بدوز</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">الحدود والآفاق</span></div><div class="idcard r"><div class="row"><span class="k">المكان</span><span class="v">دار المسرح بدوز<div class="small" style="margin-top:6px;line-height:1.6">31 أكتوبر 2026</div></span></div><div class="row"><span class="k">العنوان</span><span class="v">الذكاء الاصطناعي والإبداع الإنساني: الحدود والآفاق</span></div><div class="row"><span class="k">المحاور</span><span class="v">7 محاور<div class="small" style="margin-top:6px;line-height:1.6">كما وردت في الملف</div></span></div><div class="row"><span class="k">الشروط</span><span class="v">5 شروط<div class="small" style="margin-top:6px;line-height:1.6">كما وردت في الملف</div></span></div></div><div class="stack"><figure class="ph r" style="height:360px"><img src="assets/pg/pg36_1.webp" alt="ملصق الندوة" loading="lazy" decoding="async"><figcaption>ملصق الندوة</figcaption></figure></div>
+    <div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">31 أكتوبر 2026 — 09:30 — دار المسرح بدوز</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">الحدود والآفاق</span></div><div class="idcard r"><div class="row"><span class="k">المكان</span><span class="v">دار المسرح بدوز<div class="small" style="margin-top:6px;line-height:1.6">31 أكتوبر 2026</div></span></div><div class="row"><span class="k">العنوان</span><span class="v">الذكاء الاصطناعي والإبداع الإنساني: الحدود والآفاق</span></div><div class="row"><span class="k">المحاور</span><span class="v">7 محاور<div class="small" style="margin-top:6px;line-height:1.6">كما وردت في الملف</div></span></div><div class="row"><span class="k">الشروط</span><span class="v">5 شروط<div class="small" style="margin-top:6px;line-height:1.6">كما وردت في الملف</div></span></div></div><div class="stack"><figure class="ph r" style="aspect-ratio:0.6667;max-height:320px"><img src="assets/pg/pg36_1.webp" alt="ملصق الندوة" decoding="async"><figcaption>ملصق الندوة</figcaption></figure></div>
   </div>
   <span class="src">صفحة 36 / 75</span>
 </section>n<section class="slide dark" data-t="flip">
@@ -871,7 +875,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">تغطية الندوة</p>
-    <div class="stack"><figure class="ph r" style="height:360px"><img src="assets/pg/pg37_1.webp" alt="تغطية صحفية للندوة" loading="lazy" decoding="async"><figcaption>تغطية صحفية للندوة</figcaption></figure><figure class="ph r" style="height:360px"><img src="assets/pg/pg37_2.webp" alt="تغطية صحفية للندوة" loading="lazy" decoding="async"><figcaption>تغطية صحفية للندوة</figcaption></figure></div><p class="small r">الصفحة 37: تغطية صحفية للندوة.</p>
+    <div class="stack"><figure class="ph r" style="aspect-ratio:1.3269;max-height:320px"><img src="assets/pg/pg37_1.webp" alt="تغطية صحفية للندوة" decoding="async"><figcaption>تغطية صحفية للندوة</figcaption></figure><figure class="ph r" style="aspect-ratio:2.0056;max-height:320px"><img src="assets/pg/pg37_2.webp" alt="تغطية صحفية للندوة" decoding="async"><figcaption>تغطية صحفية للندوة</figcaption></figure></div><p class="small r">الصفحة 37: تغطية صحفية للندوة.</p>
   </div>
   <span class="src">صفحة 37 / 75</span>
 </section>n<section class="slide" data-t="rise">
@@ -882,7 +886,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">تغطية الندوة</p>
-    <div class="grid2"><figure class="ph r" style="height:260px"><img src="assets/pg/pg38_1.webp" alt="تغطية" loading="lazy" decoding="async"><figcaption>تغطية</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg38_2.webp" alt="تغطية" loading="lazy" decoding="async"><figcaption>تغطية</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg38_3.webp" alt="تغطية" loading="lazy" decoding="async"><figcaption>تغطية</figcaption></figure></div><p class="small r">الصفحة 38: تغطية صحفية.</p>
+    <div class="grid2"><figure class="ph r" style="aspect-ratio:0.7062;max-height:320px"><img src="assets/pg/pg38_1.webp" alt="تغطية" decoding="async"><figcaption>تغطية</figcaption></figure><figure class="ph r" style="aspect-ratio:0.7069;max-height:320px"><img src="assets/pg/pg38_2.webp" alt="تغطية" decoding="async"><figcaption>تغطية</figcaption></figure><figure class="ph r" style="aspect-ratio:0.7069;max-height:320px"><img src="assets/pg/pg38_3.webp" alt="تغطية" decoding="async"><figcaption>تغطية</figcaption></figure></div>
   </div>
   <span class="src">صفحة 38 / 75</span>
 </section>n<section class="slide dark" data-t="zoom">
@@ -893,7 +897,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">تغطية صحفية</p>
-    <div class="stack"><figure class="ph r" style="height:360px"><img src="assets/pg/pg39_1.webp" alt="تغطية" loading="lazy" decoding="async"><figcaption>تغطية</figcaption></figure><figure class="ph r" style="height:360px"><img src="assets/pg/pg39_2.webp" alt="تغطية" loading="lazy" decoding="async"><figcaption>تغطية</figcaption></figure></div><div class="stack"><figure class="ph r" style="height:360px"><img src="assets/pg/pg40_1.webp" alt="تغطية" loading="lazy" decoding="async"><figcaption>تغطية</figcaption></figure><figure class="ph r" style="height:360px"><img src="assets/pg/pg40_2.webp" alt="تغطية" loading="lazy" decoding="async"><figcaption>تغطية</figcaption></figure></div>
+    <div class="stack"><figure class="ph r" style="aspect-ratio:1.3333;max-height:320px"><img src="assets/pg/pg39_1.webp" alt="تغطية" decoding="async"><figcaption>تغطية</figcaption></figure><figure class="ph r" style="aspect-ratio:0.4502;max-height:320px"><img src="assets/pg/pg39_2.webp" alt="تغطية" decoding="async"><figcaption>تغطية</figcaption></figure></div><div class="stack"><figure class="ph r" style="aspect-ratio:1.5004;max-height:320px"><img src="assets/pg/pg40_1.webp" alt="تغطية" decoding="async"><figcaption>تغطية</figcaption></figure><figure class="ph r" style="aspect-ratio:1.3333;max-height:320px"><img src="assets/pg/pg40_2.webp" alt="تغطية" decoding="async"><figcaption>تغطية</figcaption></figure></div>
   </div>
   <span class="src">صفحة 39-40 / 75</span>
 </section>n<section class="slide" data-t="slide">
@@ -904,7 +908,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">ملصقات الدورة</p>
-    <div class="grid2"><figure class="ph r" style="height:260px"><img src="assets/pg/pg41_1.webp" alt="ملصق" loading="lazy" decoding="async"><figcaption>ملصق</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg41_2.webp" alt="ملصق" loading="lazy" decoding="async"><figcaption>ملصق</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg41_3.webp" alt="ملصق" loading="lazy" decoding="async"><figcaption>ملصق</figcaption></figure></div>
+    <div class="grid2"><figure class="ph r" style="aspect-ratio:0.8163;max-height:320px"><img src="assets/pg/pg41_1.webp" alt="ملصق" decoding="async"><figcaption>ملصق</figcaption></figure><figure class="ph r" style="aspect-ratio:0.7662;max-height:320px"><img src="assets/pg/pg41_2.webp" alt="ملصق" decoding="async"><figcaption>ملصق</figcaption></figure><figure class="ph r" style="aspect-ratio:1.5004;max-height:320px"><img src="assets/pg/pg41_3.webp" alt="ملصق" decoding="async"><figcaption>ملصق</figcaption></figure></div>
   </div>
   <span class="src">صفحة 41 / 75</span>
 </section>n<section class="slide" data-t="flip">
@@ -915,7 +919,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">ملصقات الدورة</p>
-    <div class="grid2"><figure class="ph r" style="height:260px"><img src="assets/pg/pg42_1.webp" alt="ملصق" loading="lazy" decoding="async"><figcaption>ملصق</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg42_2.webp" alt="ملصق" loading="lazy" decoding="async"><figcaption>ملصق</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg42_3.webp" alt="ملصق" loading="lazy" decoding="async"><figcaption>ملصق</figcaption></figure></div>
+    <div class="grid2"><figure class="ph r" style="aspect-ratio:0.7069;max-height:320px"><img src="assets/pg/pg42_1.webp" alt="ملصق" decoding="async"><figcaption>ملصق</figcaption></figure><figure class="ph r" style="aspect-ratio:0.7069;max-height:320px"><img src="assets/pg/pg42_2.webp" alt="ملصق" decoding="async"><figcaption>ملصق</figcaption></figure><figure class="ph r" style="aspect-ratio:0.7064;max-height:320px"><img src="assets/pg/pg42_3.webp" alt="ملصق" decoding="async"><figcaption>ملصق</figcaption></figure></div>
   </div>
   <span class="src">صفحة 42 / 75</span>
 </section>n<section class="slide" data-t="rise">
@@ -926,7 +930,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">لقاء 31 أكتوبر</p>
-    <div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">31 أكتوبر 2026 — 18:00</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">يديره عز الدين بن محمود</span></div><div class="idcard r"><div class="row"><span class="k">التاريخ</span><span class="v">31 أكتوبر 2026<div class="small" style="margin-top:6px;line-height:1.6">18:00</div></span></div><div class="row"><span class="k">المدير</span><span class="v">عز الدين بن محمود</span></div><div class="row"><span class="k">المشارك</span><span class="v">إدريس المرابط<div class="small" style="margin-top:6px;line-height:1.6">المغرب</div></span></div></div><div class="stack"><figure class="ph r" style="height:360px"><img src="assets/pg/pg43_1.webp" alt="لقاء" loading="lazy" decoding="async"><figcaption>لقاء</figcaption></figure><figure class="ph r" style="height:360px"><img src="assets/pg/pg43_2.webp" alt="لقاء" loading="lazy" decoding="async"><figcaption>لقاء</figcaption></figure></div>
+    <div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">31 أكتوبر 2026 — 18:00</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">يديره عز الدين بن محمود</span></div><div class="idcard r"><div class="row"><span class="k">التاريخ</span><span class="v">31 أكتوبر 2026<div class="small" style="margin-top:6px;line-height:1.6">18:00</div></span></div><div class="row"><span class="k">المدير</span><span class="v">عز الدين بن محمود</span></div><div class="row"><span class="k">المشارك</span><span class="v">إدريس المرابط<div class="small" style="margin-top:6px;line-height:1.6">المغرب</div></span></div></div><div class="stack"><figure class="ph r" style="aspect-ratio:1.5004;max-height:320px"><img src="assets/pg/pg43_1.webp" alt="لقاء" decoding="async"><figcaption>لقاء</figcaption></figure><figure class="ph r" style="aspect-ratio:0.7500;max-height:320px"><img src="assets/pg/pg43_2.webp" alt="لقاء" decoding="async"><figcaption>لقاء</figcaption></figure></div>
   </div>
   <span class="src">صفحة 43 / 75</span>
 </section>n<section class="slide dark" data-t="zoom">
@@ -937,7 +941,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">أنشطة الشباب</p>
-    <div class="stack"><figure class="ph r" style="height:360px"><img src="assets/pg/pg44_1.webp" alt="أنشطة" loading="lazy" decoding="async"><figcaption>أنشطة</figcaption></figure><figure class="ph r" style="height:360px"><img src="assets/pg/pg44_2.webp" alt="أنشطة" loading="lazy" decoding="async"><figcaption>أنشطة</figcaption></figure></div><div class="grid2"><figure class="ph r" style="height:260px"><img src="assets/pg/pg45_1.webp" alt="أنشطة" loading="lazy" decoding="async"><figcaption>أنشطة</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg45_2.webp" alt="أنشطة" loading="lazy" decoding="async"><figcaption>أنشطة</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg45_3.webp" alt="أنشطة" loading="lazy" decoding="async"><figcaption>أنشطة</figcaption></figure></div>
+    <div class="stack"><figure class="ph r" style="aspect-ratio:1.5912;max-height:320px"><img src="assets/pg/pg44_1.webp" alt="أنشطة" decoding="async"><figcaption>أنشطة</figcaption></figure><figure class="ph r" style="aspect-ratio:1.3333;max-height:320px"><img src="assets/pg/pg44_2.webp" alt="أنشطة" decoding="async"><figcaption>أنشطة</figcaption></figure></div><div class="grid2"><figure class="ph r" style="aspect-ratio:1.5004;max-height:320px"><img src="assets/pg/pg45_1.webp" alt="أنشطة" decoding="async"><figcaption>أنشطة</figcaption></figure><figure class="ph r" style="aspect-ratio:1.4993;max-height:320px"><img src="assets/pg/pg45_2.webp" alt="أنشطة" decoding="async"><figcaption>أنشطة</figcaption></figure><figure class="ph r" style="aspect-ratio:1.4993;max-height:320px"><img src="assets/pg/pg45_3.webp" alt="أنشطة" decoding="async"><figcaption>أنشطة</figcaption></figure></div>
   </div>
   <span class="src">صفحة 44-45 / 75</span>
 </section>n<section class="slide" data-t="slide">
@@ -948,7 +952,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">أنشطة الشباب</p>
-    <div class="grid2"><figure class="ph r" style="height:260px"><img src="assets/pg/pg46_1.webp" alt="أنشطة" loading="lazy" decoding="async"><figcaption>أنشطة</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg46_2.webp" alt="أنشطة" loading="lazy" decoding="async"><figcaption>أنشطة</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg46_3.webp" alt="أنشطة" loading="lazy" decoding="async"><figcaption>أنشطة</figcaption></figure></div><div class="stack"><figure class="ph r" style="height:360px"><img src="assets/pg/pg47_1.webp" alt="أنشطة" loading="lazy" decoding="async"><figcaption>أنشطة</figcaption></figure><figure class="ph r" style="height:360px"><img src="assets/pg/pg47_2.webp" alt="أنشطة" loading="lazy" decoding="async"><figcaption>أنشطة</figcaption></figure></div>
+    <div class="grid2"><figure class="ph r" style="aspect-ratio:1.5004;max-height:320px"><img src="assets/pg/pg46_1.webp" alt="أنشطة" decoding="async"><figcaption>أنشطة</figcaption></figure><figure class="ph r" style="aspect-ratio:1.0079;max-height:320px"><img src="assets/pg/pg46_2.webp" alt="أنشطة" decoding="async"><figcaption>أنشطة</figcaption></figure><figure class="ph r" style="aspect-ratio:1.4993;max-height:320px"><img src="assets/pg/pg46_3.webp" alt="أنشطة" decoding="async"><figcaption>أنشطة</figcaption></figure></div><div class="stack"><figure class="ph r" style="aspect-ratio:1.2590;max-height:320px"><img src="assets/pg/pg47_1.webp" alt="أنشطة" decoding="async"><figcaption>أنشطة</figcaption></figure><figure class="ph r" style="aspect-ratio:1.2278;max-height:320px"><img src="assets/pg/pg47_2.webp" alt="أنشطة" decoding="async"><figcaption>أنشطة</figcaption></figure></div>
   </div>
   <span class="src">صفحة 46-47 / 75</span>
 </section>n<section class="slide dark" data-t="flip">
@@ -959,7 +963,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">استقبال</p>
-    <div class="grid2"><figure class="ph r" style="height:260px"><img src="assets/pg/pg48_1.webp" alt="استقبال" loading="lazy" decoding="async"><figcaption>استقبال</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg48_2.webp" alt="استقبال" loading="lazy" decoding="async"><figcaption>استقبال</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg48_3.webp" alt="استقبال" loading="lazy" decoding="async"><figcaption>استقبال</figcaption></figure></div><p class="small r">الصفحة 48: صور استقبال ومشاركات.</p>
+    <div class="grid2"><figure class="ph r" style="aspect-ratio:0.9463;max-height:320px"><img src="assets/pg/pg48_1.webp" alt="استقبال" decoding="async"><figcaption>استقبال</figcaption></figure><figure class="ph r" style="aspect-ratio:1.0898;max-height:320px"><img src="assets/pg/pg48_2.webp" alt="استقبال" decoding="async"><figcaption>استقبال</figcaption></figure><figure class="ph r" style="aspect-ratio:1.3501;max-height:320px"><img src="assets/pg/pg48_3.webp" alt="استقبال" decoding="async"><figcaption>استقبال</figcaption></figure></div><p class="small r" style="margin:4px 0 0;font-size:14px;line-height:1.4">الصفحة 48: صور استقبال ومشاركات.</p>
   </div>
   <span class="src">صفحة 48 / 75</span>
 </section>n<section class="slide" data-t="rise">
@@ -970,7 +974,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">سهرات فنية</p>
-    <div class="grid2"><div class="card r"><span class="tag">29 أكتوبر</span><h3>«عبق التراث»</h3><p>سهرة فنية</p></div><div class="card r"><span class="tag">30 أكتوبر</span><h3>«أصوات من التراث»</h3><p>سهرة فنية</p></div><div class="card r"><span class="tag">31 أكتوبر</span><h3>«نجوم البادية»</h3><p>سهرة فنية — دخول 5 د</p></div></div><div class="stack"><figure class="ph r" style="height:360px"><img src="assets/pg/pg49_1.webp" alt="سهرة" loading="lazy" decoding="async"><figcaption>سهرة</figcaption></figure><figure class="ph r" style="height:360px"><img src="assets/pg/pg49_2.webp" alt="سهرة" loading="lazy" decoding="async"><figcaption>سهرة</figcaption></figure></div>
+    <div class="grid2"><div class="card r"><span class="tag">29 أكتوبر</span><h3>«عبق التراث»</h3><p>سهرة فنية</p></div><div class="card r"><span class="tag">30 أكتوبر</span><h3>«أصوات من التراث»</h3><p>سهرة فنية</p></div><div class="card r"><span class="tag">31 أكتوبر</span><h3>«نجوم البادية»</h3><p>سهرة فنية — دخول 5 د</p></div></div><div class="stack"><figure class="ph r" style="aspect-ratio:1.5004;max-height:320px"><img src="assets/pg/pg49_1.webp" alt="سهرة" decoding="async"><figcaption>سهرة</figcaption></figure><figure class="ph r" style="aspect-ratio:1.5004;max-height:320px"><img src="assets/pg/pg49_2.webp" alt="سهرة" decoding="async"><figcaption>سهرة</figcaption></figure></div>
   </div>
   <span class="src">صفحة 49 / 75</span>
 </section>n<section class="slide" data-t="zoom">
@@ -981,7 +985,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">اختتام</p>
-    <div class="grid2"><figure class="ph r" style="height:260px"><img src="assets/pg/pg50_1.webp" alt="اختتام" loading="lazy" decoding="async"><figcaption>اختتام</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg50_2.webp" alt="اختتام" loading="lazy" decoding="async"><figcaption>اختتام</figcaption></figure></div>
+    <div class="grid2"><figure class="ph r" style="aspect-ratio:0.7500;max-height:320px"><img src="assets/pg/pg50_1.webp" alt="اختتام" decoding="async"><figcaption>اختتام</figcaption></figure><figure class="ph r" style="aspect-ratio:1.3333;max-height:320px"><img src="assets/pg/pg50_2.webp" alt="اختتام" decoding="async"><figcaption>اختتام</figcaption></figure></div>
   </div>
   <span class="src">صفحة 50 / 75</span>
 </section>n<section class="slide dark" data-t="slide">
@@ -992,7 +996,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">اختتام</p>
-    <div class="stack"><figure class="ph r" style="height:360px"><img src="assets/pg/pg50_3.webp" alt="اختتام" loading="lazy" decoding="async"><figcaption>اختتام</figcaption></figure></div><div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">اختتام الدورة العاشرة</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">01 نوفمبر 2026</span></div>
+    <div class="stack"><figure class="ph r" style="aspect-ratio:1.3333;max-height:320px"><img src="assets/pg/pg50_3.webp" alt="اختتام" decoding="async"><figcaption>اختتام</figcaption></figure></div><div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">اختتام الدورة العاشرة</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">01 نوفمبر 2026</span></div>
   </div>
   <span class="src">صفحة 50 / 75</span>
 </section>n<section class="slide" data-t="flip">
@@ -1003,7 +1007,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">رسالة شكر</p>
-    <div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">معتمد دوز الجنوبية</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">محمد عبد السلام الدحماني → عزالدين بالطيب</span></div><div class="quote r"><p>رسالة شكر وتقدير من معتمد دوز الجنوبية إلى رئيس جمعية مهرجان دوز الدولي للشعر الشعبي «شموع» الأستاذ عزالدين بالطيب.</p><cite>معتمدية دوز الجنوبية</cite></div><div class="stack"><figure class="ph r" style="height:360px"><img src="assets/pg/pg51_1.webp" alt="رسالة شكر" loading="lazy" decoding="async"><figcaption>رسالة شكر</figcaption></figure><figure class="ph r" style="height:360px"><img src="assets/pg/pg51_2.webp" alt="رسالة شكر" loading="lazy" decoding="async"><figcaption>رسالة شكر</figcaption></figure></div>
+    <div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">معتمد دوز الجنوبية</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">محمد عبد السلام الدحماني → عزالدين بالطيب</span></div><div class="quote r"><p>رسالة شكر وتقدير من معتمد دوز الجنوبية إلى رئيس جمعية مهرجان دوز الدولي للشعر الشعبي «شموع» الأستاذ عزالدين بالطيب.</p><cite>معتمدية دوز الجنوبية</cite></div><div class="stack"><figure class="ph r" style="aspect-ratio:1.5004;max-height:320px"><img src="assets/pg/pg51_1.webp" alt="رسالة شكر" decoding="async"><figcaption>رسالة شكر</figcaption></figure><figure class="ph r" style="aspect-ratio:1.5004;max-height:320px"><img src="assets/pg/pg51_2.webp" alt="رسالة شكر" decoding="async"><figcaption>رسالة شكر</figcaption></figure></div>
   </div>
   <span class="src">صفحة 51 / 75</span>
 </section>n<section class="slide dark" data-t="rise">
@@ -1014,7 +1018,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">إذاعة</p>
-    <div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">إذاعة النجمة</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">الخيمة مع إيناس حراثي</span></div><div class="stack"><figure class="ph r" style="height:360px"><img src="assets/pg/pg52_1.webp" alt="إذاعة" loading="lazy" decoding="async"><figcaption>إذاعة</figcaption></figure></div>
+    <div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">إذاعة النجمة</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">الخيمة مع إيناس حراثي</span></div><div class="stack"><figure class="ph r" style="aspect-ratio:0.7257;max-height:320px"><img src="assets/pg/pg52_1.webp" alt="إذاعة" decoding="async"><figcaption>إذاعة</figcaption></figure></div>
   </div>
   <span class="src">صفحة 52 / 75</span>
 </section>n<section class="slide dark" data-t="zoom">
@@ -1025,7 +1029,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">إذاعة</p>
-    <div class="grid2"><figure class="ph r" style="height:260px"><img src="assets/pg/pg53_1.webp" alt="إذاعة" loading="lazy" decoding="async"><figcaption>إذاعة</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg53_2.webp" alt="إذاعة" loading="lazy" decoding="async"><figcaption>إذاعة</figcaption></figure></div><p class="small r">الصفحات 52-53: إذاعة النجمة / الخيمة.</p>
+    <div class="grid2"><figure class="ph r" style="aspect-ratio:1.0000;max-height:320px"><img src="assets/pg/pg53_1.webp" alt="إذاعة" decoding="async"><figcaption>إذاعة</figcaption></figure><figure class="ph r" style="aspect-ratio:1.0000;max-height:320px"><img src="assets/pg/pg53_2.webp" alt="إذاعة" decoding="async"><figcaption>إذاعة</figcaption></figure></div><p class="small r">الصفحات 52-53: إذاعة النجمة / الخيمة.</p>
   </div>
   <span class="src">صفحة 53 / 75</span>
 </section>n<section class="slide" data-t="slide">
@@ -1036,7 +1040,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">منوعة مسافات</p>
-    <div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">08 نوفمبر 2026 — 21:00-23:00</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">منوعة مسافات</span></div><div class="idcard r"><div class="row"><span class="k">التاريخ</span><span class="v">08 نوفمبر 2026<div class="small" style="margin-top:6px;line-height:1.6">21:00 — 23:00</div></span></div><div class="row"><span class="k">المشاركون</span><span class="v">عز الدين بالطيب، حسن مبارك، رضا عبداللطيف</span></div></div><div class="stack"><figure class="ph r" style="height:360px"><img src="assets/pg/pg54_1.webp" alt="منوعة" loading="lazy" decoding="async"><figcaption>منوعة</figcaption></figure><figure class="ph r" style="height:360px"><img src="assets/pg/pg54_2.webp" alt="منوعة" loading="lazy" decoding="async"><figcaption>منوعة</figcaption></figure></div>
+    <div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">08 نوفمبر 2026 — 21:00-23:00</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">منوعة مسافات</span></div><div class="idcard r"><div class="row"><span class="k">التاريخ</span><span class="v">08 نوفمبر 2026<div class="small" style="margin-top:6px;line-height:1.6">21:00 — 23:00</div></span></div><div class="row"><span class="k">المشاركون</span><span class="v">عز الدين بالطيب، حسن مبارك، رضا عبداللطيف</span></div></div><div class="stack"><figure class="ph r" style="aspect-ratio:1.0729;max-height:320px"><img src="assets/pg/pg54_1.webp" alt="منوعة" decoding="async"><figcaption>منوعة</figcaption></figure><figure class="ph r" style="aspect-ratio:1.5000;max-height:320px"><img src="assets/pg/pg54_2.webp" alt="منوعة" decoding="async"><figcaption>منوعة</figcaption></figure></div>
   </div>
   <span class="src">صفحة 54 / 75</span>
 </section>n<section class="slide dark" data-t="flip">
@@ -1047,7 +1051,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">تغطية صحفية</p>
-    <div class="quote r"><p>ذاكرة الصحراء وقوافيها…</p><cite>المغرب — ليلى بورقعة — 05 نوفمبر 2026</cite></div><div class="stack"><figure class="ph r" style="height:360px"><img src="assets/pg/pg55_1.webp" alt="المغرب" loading="lazy" decoding="async"><figcaption>المغرب</figcaption></figure><figure class="ph r" style="height:360px"><img src="assets/pg/pg56_1.webp" alt="Le Temps" loading="lazy" decoding="async"><figcaption>Le Temps</figcaption></figure></div>
+    <div class="quote r"><p>ذاكرة الصحراء وقوافيها…</p><cite>المغرب — ليلى بورقعة — 05 نوفمبر 2026</cite></div><div class="stack"><figure class="ph r" style="aspect-ratio:0.4497;max-height:320px"><img src="assets/pg/pg55_1.webp" alt="المغرب" decoding="async"><figcaption>المغرب</figcaption></figure><figure class="ph r" style="aspect-ratio:0.7291;max-height:320px"><img src="assets/pg/pg56_1.webp" alt="Le Temps" decoding="async"><figcaption>Le Temps</figcaption></figure></div>
   </div>
   <span class="src">صفحة 55-56 / 75</span>
 </section>n<section class="slide" data-t="rise">
@@ -1058,7 +1062,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">تغطية صحفية</p>
-    <div class="quote r"><p>A Douz, la poésie se transmet…</p><cite>Le Temps Dimanche — 08 أكتوبر 2026</cite></div><div class="stack"><figure class="ph r" style="height:360px"><img src="assets/pg/pg57_1.webp" alt="Le Temps" loading="lazy" decoding="async"><figcaption>Le Temps</figcaption></figure><figure class="ph r" style="height:360px"><img src="assets/pg/pg58_1.webp" alt="Le Temps" loading="lazy" decoding="async"><figcaption>Le Temps</figcaption></figure></div>
+    <div class="quote r"><p>A Douz, la poésie se transmet…</p><cite>Le Temps Dimanche — 08 أكتوبر 2026</cite></div><div class="stack"><figure class="ph r" style="aspect-ratio:0.6494;max-height:320px"><img src="assets/pg/pg57_1.webp" alt="Le Temps" decoding="async"><figcaption>Le Temps</figcaption></figure><figure class="ph r" style="aspect-ratio:1.7388;max-height:320px"><img src="assets/pg/pg58_1.webp" alt="Le Temps" decoding="async"><figcaption>Le Temps</figcaption></figure></div>
   </div>
   <span class="src">صفحة 57-58 / 75</span>
 </section>n<section class="slide dark" data-t="zoom">
@@ -1069,7 +1073,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">شهادة إنجاز</p>
-    <div class="quote r"><p>شهادة إنجاز عدد 656/2026، 16 نوفمبر 2026، المندوب حسن ذياب.</p><cite>المندوبية الجهوية</cite></div><div class="stack"><figure class="ph r" style="height:360px"><img src="assets/pg/pg59_1.webp" alt="شهادة" loading="lazy" decoding="async"><figcaption>شهادة</figcaption></figure></div><div class="chips r"><span class="chip">عدد 656/2026</span><span class="chip">16/11/2026</span><span class="chip">المندوب حسن ذياب</span></div>
+    <div class="quote r"><p>شهادة إنجاز عدد 656/2026، 16 نوفمبر 2026، المندوب حسن ذياب.</p><cite>المندوبية الجهوية</cite></div><div class="stack"><figure class="ph r" style="aspect-ratio:0.7334;max-height:320px"><img src="assets/pg/pg59_1.webp" alt="شهادة" decoding="async"><figcaption>شهادة</figcaption></figure></div><div class="chips r"><span class="chip">عدد 656/2026</span><span class="chip">16/11/2026</span><span class="chip">المندوب حسن ذياب</span></div>
   </div>
   <span class="src">صفحة 59 / 75</span>
 </section>n<section class="slide dark" data-t="slide">
@@ -1094,7 +1098,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">الملصق oficial</p>
-    <figure class="ph r" style="height:420px"><img src="assets/pg/pg60_1.webp" alt="الملصق: احتفالية النصف قرن للشاعر البشير عبد العظيم (1921-1977) — 28 نوفمبر 2026" loading="lazy" decoding="async"><figcaption>الملصق: احتفالية النصف قرن للشاعر البشير عبد العظيم (1921-1977) — 28 نوفمبر 2026</figcaption></figure><div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">28 نوفمبر 2026</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">البشير عبد العظيم (1921-1977)</span></div>
+    <figure class="ph r" style="aspect-ratio:0.7069;max-height:320px"><img src="assets/pg/pg60_1.webp" alt="الملصق: احتفالية النصف قرن للشاعر البشير عبد العظيم (1921-1977) — 28 نوفمبر 2026" decoding="async"><figcaption>الملصق: احتفالية النصف قرن للشاعر البشير عبد العظيم (1921-1977) — 28 نوفمبر 2026</figcaption></figure><div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">28 نوفمبر 2026</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">البشير عبد العظيم (1921-1977)</span></div>
   </div>
   <span class="src">صفحة 60 / 75</span>
 </section>n<section class="slide" data-t="rise">
@@ -1105,7 +1109,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">البرنامج 08:30→20:30</p>
-    <div class="idcard r"><div class="row"><span class="k">08:30</span><span class="v">استقبال<div class="small" style="margin-top:6px;line-height:1.6">28 نوفمبر 2026</div></span></div><div class="row"><span class="k">09:00</span><span class="v">افتتاح<div class="small" style="margin-top:6px;line-height:1.6">كلمة رئيس الجمعية</div></span></div><div class="row"><span class="k">10:00</span><span class="v">عرض «رحلة عمر»<div class="small" style="margin-top:6px;line-height:1.6">رؤية وإخراج جمال عبد النور</div></span></div><div class="row"><span class="k">14:00</span><span class="v">معلقات<div class="small" style="margin-top:6px;line-height:1.6">قراءات شعرية</div></span></div><div class="row"><span class="k">20:30</span><span class="v">اختتام<div class="small" style="margin-top:6px;line-height:1.6">شكر وتقدير للهيئة المديرة</div></span></div></div><div class="stack"><figure class="ph r" style="height:360px"><img src="assets/pg/pg61_1.webp" alt="برنامج" loading="lazy" decoding="async"><figcaption>برنامج</figcaption></figure><figure class="ph r" style="height:360px"><img src="assets/pg/pg62_1.webp" alt="برنامج" loading="lazy" decoding="async"><figcaption>برنامج</figcaption></figure></div>
+    <div class="idcard r"><div class="row"><span class="k">08:30</span><span class="v">استقبال<div class="small" style="margin-top:6px;line-height:1.6">28 نوفمبر 2026</div></span></div><div class="row"><span class="k">09:00</span><span class="v">افتتاح<div class="small" style="margin-top:6px;line-height:1.6">كلمة رئيس الجمعية</div></span></div><div class="row"><span class="k">10:00</span><span class="v">عرض «رحلة عمر»<div class="small" style="margin-top:6px;line-height:1.6">رؤية وإخراج جمال عبد النور</div></span></div><div class="row"><span class="k">14:00</span><span class="v">معلقات<div class="small" style="margin-top:6px;line-height:1.6">قراءات شعرية</div></span></div><div class="row"><span class="k">20:30</span><span class="v">اختتام<div class="small" style="margin-top:6px;line-height:1.6">شكر وتقدير للهيئة المديرة</div></span></div></div><div class="stack"><figure class="ph r" style="aspect-ratio:1.7778;max-height:320px"><img src="assets/pg/pg61_1.webp" alt="برنامج" decoding="async"><figcaption>برنامج</figcaption></figure><figure class="ph r" style="aspect-ratio:0.4000;max-height:320px"><img src="assets/pg/pg62_1.webp" alt="برنامج" decoding="async"><figcaption>برنامج</figcaption></figure></div>
   </div>
   <span class="src">صفحة 61-62 / 75</span>
 </section>n<section class="slide dark" data-t="zoom">
@@ -1116,7 +1120,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">صور من احتفالية النصف قرن</p>
-    <div class="grid2"><figure class="ph r" style="height:260px"><img src="assets/pg/pg63_3.webp" alt="صورة من احتفالية النصف قرن" loading="lazy" decoding="async"><figcaption>صورة من احتفالية النصف قرن</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg63_4.webp" alt="صورة من احتفالية النصف قرن" loading="lazy" decoding="async"><figcaption>صورة من احتفالية النصف قرن</figcaption></figure></div><div class="chips r"><span class="chip">البشير عبد العظيم (1921-1977)</span><span class="chip">28 نوفمبر 2026</span><span class="chip">دوز</span></div>
+    <div class="grid2"><figure class="ph r" style="aspect-ratio:1.3333;max-height:320px"><img src="assets/pg/pg63_3.webp" alt="صورة من احتفالية النصف قرن" decoding="async"><figcaption>صورة من احتفالية النصف قرن</figcaption></figure><figure class="ph r" style="aspect-ratio:1.7778;max-height:320px"><img src="assets/pg/pg63_4.webp" alt="صورة من احتفالية النصف قرن" decoding="async"><figcaption>صورة من احتفالية النصف قرن</figcaption></figure></div><div class="chips r"><span class="chip">البشير عبد العظيم (1921-1977)</span><span class="chip">28 نوفمبر 2026</span><span class="chip">دوز</span></div>
   </div>
   <span class="src">صفحة 63 / 75</span>
 </section>n<section class="slide" data-t="slide">
@@ -1127,7 +1131,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">تغطية fotografية للحفل</p>
-    <div class="grid2"><figure class="ph r" style="height:260px"><img src="assets/pg/pg64_1.webp" alt="صورة من الاحتفالية" loading="lazy" decoding="async"><figcaption>صورة من الاحتفالية</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg64_2.webp" alt="صورة من الاحتفالية" loading="lazy" decoding="async"><figcaption>صورة من الاحتفالية</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg65_1.webp" alt="صورة من الاحتفالية" loading="lazy" decoding="async"><figcaption>صورة من الاحتفالية</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg65_2.webp" alt="صورة من الاحتفالية" loading="lazy" decoding="async"><figcaption>صورة من الاحتفالية</figcaption></figure></div>
+    <div class="grid2"><figure class="ph r" style="aspect-ratio:1.7778;max-height:320px"><img src="assets/pg/pg64_1.webp" alt="صورة من الاحتفالية" decoding="async"><figcaption>صورة من الاحتفالية</figcaption></figure><figure class="ph r" style="aspect-ratio:1.5000;max-height:320px"><img src="assets/pg/pg64_2.webp" alt="صورة من الاحتفالية" decoding="async"><figcaption>صورة من الاحتفالية</figcaption></figure><figure class="ph r" style="aspect-ratio:1.3333;max-height:320px"><img src="assets/pg/pg65_1.webp" alt="صورة من الاحتفالية" decoding="async"><figcaption>صورة من الاحتفالية</figcaption></figure><figure class="ph r" style="aspect-ratio:1.5000;max-height:320px"><img src="assets/pg/pg65_2.webp" alt="صورة من الاحتفالية" decoding="async"><figcaption>صورة من الاحتفالية</figcaption></figure></div>
   </div>
   <span class="src">صفحة 64-65 / 75</span>
 </section>n<section class="slide dark" data-t="flip">
@@ -1138,7 +1142,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">صور من الاحتفالية والتكريم</p>
-    <div class="stack"><figure class="ph r" style="height:360px"><img src="assets/pg/pg66_1.webp" alt="صورة من الاحتفالية" loading="lazy" decoding="async"><figcaption>صورة من الاحتفالية</figcaption></figure><figure class="ph r" style="height:360px"><img src="assets/pg/pg66_2.webp" alt="صورة من الاحتفالية" loading="lazy" decoding="async"><figcaption>صورة من الاحتفالية</figcaption></figure></div><div class="grid2"><figure class="ph r" style="height:260px"><img src="assets/pg/pg67_1.webp" alt="صورة من الاحتفالية" loading="lazy" decoding="async"><figcaption>صورة من الاحتفالية</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg67_2.webp" alt="صورة من الاحتفالية" loading="lazy" decoding="async"><figcaption>صورة من الاحتفالية</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg68_1.webp" alt="صورة من الاحتفالية" loading="lazy" decoding="async"><figcaption>صورة من الاحتفالية</figcaption></figure><figure class="ph r" style="height:260px"><img src="assets/pg/pg68_2.webp" alt="صورة من الاحتفالية" loading="lazy" decoding="async"><figcaption>صورة من الاحتفالية</figcaption></figure></div>
+    <div class="stack"><figure class="ph r" style="aspect-ratio:0.6667;max-height:320px"><img src="assets/pg/pg66_1.webp" alt="صورة من الاحتفالية" decoding="async"><figcaption>صورة من الاحتفالية</figcaption></figure><figure class="ph r" style="aspect-ratio:0.7890;max-height:320px"><img src="assets/pg/pg66_2.webp" alt="صورة من الاحتفالية" decoding="async"><figcaption>صورة من الاحتفالية</figcaption></figure></div><div class="grid2"><figure class="ph r" style="aspect-ratio:1.5004;max-height:320px"><img src="assets/pg/pg67_1.webp" alt="صورة من الاحتفالية" decoding="async"><figcaption>صورة من الاحتفالية</figcaption></figure><figure class="ph r" style="aspect-ratio:1.5004;max-height:320px"><img src="assets/pg/pg67_2.webp" alt="صورة من الاحتفالية" decoding="async"><figcaption>صورة من الاحتفالية</figcaption></figure><figure class="ph r" style="aspect-ratio:1.5000;max-height:320px"><img src="assets/pg/pg68_1.webp" alt="صورة من الاحتفالية" decoding="async"><figcaption>صورة من الاحتفالية</figcaption></figure><figure class="ph r" style="aspect-ratio:1.5000;max-height:320px"><img src="assets/pg/pg68_2.webp" alt="صورة من الاحتفالية" decoding="async"><figcaption>صورة من الاحتفالية</figcaption></figure></div>
   </div>
   <span class="src">صفحة 66-68 / 75</span>
 </section>n<section class="slide dark" data-t="rise">
@@ -1149,7 +1153,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">عرض «رحلة عمر»</p>
-    <div class="quote r"><p>عرض «رحلة عمر» — رؤية وإخراج جمال عبد النور</p><cite>احتفالية النصف قرن — 28 نوفمبر 2026</cite></div><div class="stack"><figure class="ph r" style="height:360px"><img src="assets/pg/pg69_1.webp" alt="ملصق/برنامج" loading="lazy" decoding="async"><figcaption>ملصق/برنامج</figcaption></figure></div><div class="chips r"><span class="chip">معلقات</span><span class="chip">صور</span><span class="chip">شكر وتقدير للهيئة المديرة</span></div>
+    <div class="quote r"><p>عرض «رحلة عمر» — رؤية وإخراج جمال عبد النور</p><cite>احتفالية النصف قرن — 28 نوفمبر 2026</cite></div><div class="stack"><figure class="ph r" style="aspect-ratio:0.6667;max-height:320px"><img src="assets/pg/pg69_1.webp" alt="ملصق/برنامج" decoding="async"><figcaption>ملصق/برنامج</figcaption></figure></div><div class="chips r"><span class="chip">معلقات</span><span class="chip">صور</span><span class="chip">شكر وتقدير للهيئة المديرة</span></div>
   </div>
   <span class="src">صفحة 69 / 75</span>
 </section>n<section class="slide dark" data-t="zoom">
@@ -1174,7 +1178,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">الإصدار الأول</p>
-    <div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">نوفمبر 2024</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">النخلة في عيون فرسان القوافي</span></div><div class="stack"><figure class="ph r" style="height:360px"><img src="assets/pg/pg70_1.webp" alt="الكتاب" loading="lazy" decoding="async"><figcaption>الكتاب</figcaption></figure><figure class="ph r" style="height:360px"><img src="assets/pg/pg71_1.webp" alt="الكتاب" loading="lazy" decoding="async"><figcaption>الكتاب</figcaption></figure></div><p class="small r">إصدار جمعية مهرجان دوز الدولي للشعر الشعبي «شموع» — نوفمبر 2024.</p>
+    <div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">نوفمبر 2024</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">النخلة في عيون فرسان القوافي</span></div><div class="stack"><figure class="ph r" style="aspect-ratio:1.4153;max-height:320px"><img src="assets/pg/pg70_1.webp" alt="الكتاب" decoding="async"><figcaption>الكتاب</figcaption></figure><figure class="ph r" style="aspect-ratio:1.0265;max-height:320px"><img src="assets/pg/pg71_1.webp" alt="الكتاب" decoding="async"><figcaption>الكتاب</figcaption></figure></div><p class="small r">إصدار جمعية مهرجان دوز الدولي للشعر الشعبي «شموع» — نوفمبر 2024.</p>
   </div>
   <span class="src">صفحة 70-71 / 75</span>
 </section>n<section class="slide" data-t="flip">
@@ -1185,7 +1189,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">الإصدار الثاني</p>
-    <div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">أعمال ندوة 2024</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">حضور الواحة والنخلة في الموروث المادي واللامادي</span></div><div class="idcard r"><div class="row"><span class="k">الإعداد</span><span class="v">حسن مبارك</span></div><div class="row"><span class="k">الناشر</span><span class="v">Khraief Editions</span></div><div class="row"><span class="k">السعر</span><span class="v">25 دت</span></div></div><div class="stack"><figure class="ph r" style="height:360px"><img src="assets/pg/pg72_1.webp" alt="الكتاب" loading="lazy" decoding="async"><figcaption>الكتاب</figcaption></figure><figure class="ph r" style="height:360px"><img src="assets/pg/pg73_1.webp" alt="الكتاب" loading="lazy" decoding="async"><figcaption>الكتاب</figcaption></figure></div>
+    <div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">أعمال ندوة 2024</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">حضور الواحة والنخلة في الموروث المادي واللامادي</span></div><div class="idcard r"><div class="row"><span class="k">الإعداد</span><span class="v">حسن مبارك</span></div><div class="row"><span class="k">الناشر</span><span class="v">Khraief Editions</span></div><div class="row"><span class="k">السعر</span><span class="v">25 دت</span></div></div><div class="stack"><figure class="ph r" style="aspect-ratio:0.5403;max-height:320px"><img src="assets/pg/pg72_1.webp" alt="الكتاب" decoding="async"><figcaption>الكتاب</figcaption></figure><figure class="ph r" style="aspect-ratio:1.4312;max-height:320px"><img src="assets/pg/pg73_1.webp" alt="الكتاب" decoding="async"><figcaption>الكتاب</figcaption></figure></div>
   </div>
   <span class="src">صفحة 72-73 / 75</span>
 </section>n<section class="slide dark" data-t="rise">
@@ -1196,7 +1200,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">أهداف وتواصل</p>
-    <ul class="list"><li class="r">أهداف الجمعية (كما وردت في الملف).</li><li class="r">التواصل: fidouz@gmail.com / choumouaapoesie@gmail.com.</li><li class="r">فيسبوك FDouzipp / يوتيوب @festivalpoesie6245.</li></ul><div class="stack"><figure class="ph r" style="height:360px"><img src="assets/pg/pg74_1.webp" alt="أهداف" loading="lazy" decoding="async"><figcaption>أهداف</figcaption></figure></div>
+    <ul class="list"><li class="r">أهداف الجمعية (كما وردت في الملف).</li><li class="r">التواصل: fidouz@gmail.com / choumouaapoesie@gmail.com.</li><li class="r">فيسبوك FDouzipp / يوتيوب @festivalpoesie6245.</li></ul><div class="stack"><figure class="ph r" style="aspect-ratio:0.7638;max-height:320px"><img src="assets/pg/pg74_1.webp" alt="أهداف" decoding="async"><figcaption>أهداف</figcaption></figure></div>
   </div>
   <span class="src">صفحة 74 / 75</span>
 </section>n<section class="slide" data-t="zoom">
@@ -1207,7 +1211,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   </header>
   <div class="body">
     <p class="sub">المجلة — العدد 01</p>
-    <div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">جانفي 2027</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">مجلة «شموع» — العدد 01</span></div><div class="idcard r"><div class="row"><span class="k">المدير المسؤول</span><span class="v">عز الدين بن الطيب</span></div><div class="row"><span class="k">رئيس التحرير</span><span class="v">عبدالله بن مرزوق</span></div><div class="row"><span class="k">التدقيق</span><span class="v">د. أحمد البخاري الشتوي</span></div><div class="row"><span class="k">المنسق</span><span class="v">حسن مبارك</span></div><div class="row"><span class="k">هيئة التحرير</span><span class="v">د. محمد الأحول، د. إدريس جرادات، الحمروني الحمروني، علي بالطيب، الحافظ جمعة</span></div><div class="row"><span class="k">التصميم</span><span class="v">منال بريغي</span></div><div class="row"><span class="k">البريد</span><span class="v">choumouaapoesie@gmail.com</span></div></div><div class="stack"><figure class="ph r" style="height:360px"><img src="assets/pg/pg75_1.webp" alt="المجلة" loading="lazy" decoding="async"><figcaption>المجلة</figcaption></figure></div>
+    <div class="card r" style="background:linear-gradient(135deg,#123b33,#1b5548);color:#f3ecda;border-color:rgba(230,194,124,.5)"><b style="display:block;font-family:'Scheherazade',serif;font-size:30px;line-height:1.3">جانفي 2027</b><span style="display:block;margin-top:6px;font-size:20px;opacity:.92">مجلة «شموع» — العدد 01</span></div><div class="idcard r"><div class="row"><span class="k">المدير المسؤول</span><span class="v">عز الدين بن الطيب</span></div><div class="row"><span class="k">رئيس التحرير</span><span class="v">عبدالله بن مرزوق</span></div><div class="row"><span class="k">التدقيق</span><span class="v">د. أحمد البخاري الشتوي</span></div><div class="row"><span class="k">المنسق</span><span class="v">حسن مبارك</span></div><div class="row"><span class="k">هيئة التحرير</span><span class="v">د. محمد الأحول، د. إدريس جرادات، الحمروني الحمروني، علي بالطيب، الحافظ جمعة</span></div><div class="row"><span class="k">التصميم</span><span class="v">منال بريغي</span></div><div class="row"><span class="k">البريد</span><span class="v">choumouaapoesie@gmail.com</span></div></div><div class="stack"><figure class="ph r" style="aspect-ratio:0.7717;max-height:320px"><img src="assets/pg/pg75_1.webp" alt="المجلة" decoding="async"><figcaption>المجلة</figcaption></figure></div>
   </div>
   <span class="src">صفحة 75 / 75</span>
 </section>n<section class="slide dark cover" data-t="slide">
@@ -1310,7 +1314,32 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
       }
     });
   }
+  function fitImages(slide){
+    if(!slide) return;
+    var maxH = isPhone() ? Math.max(120, window.innerHeight*0.44) : 260;
+    [].slice.call(slide.querySelectorAll('.ph')).forEach(function(ph){
+      var img=ph.querySelector('img');
+      if(!img) return;
+      var apply=function(){
+        if(!img.naturalWidth || !img.naturalHeight) return;
+        var avail = ph.parentElement ? ph.parentElement.clientWidth : 0;
+        if(avail < 40) avail = slide.clientWidth || 300;
+        var aspect = img.naturalWidth / img.naturalHeight;
+        var w, h;
+        if(avail / aspect <= maxH){ w = avail; h = avail / aspect; }
+        else { h = maxH; w = maxH * aspect; }
+        if(w > avail){ w = avail; h = avail / aspect; }
+        ph.style.width = Math.round(w) + 'px';
+        ph.style.height = Math.round(h) + 'px';
+        ph.style.maxWidth = '100%';
+        ph.style.maxHeight = maxH + 'px';
+      };
+      if(img.complete && img.naturalWidth) apply();
+      else img.addEventListener('load', apply, {once:true});
+    });
+  }
   window.addEventListener('resize',fit); fit();
+  window.addEventListener('resize', function(){ fitImages(slides[idx]); });
   window.fitPhoneSlide=fitPhoneSlide;
 
   function prep(slide){
@@ -1337,6 +1366,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
     pbar.style.width=((i+1)/n*100)+'%';
     cur.textContent=pad(i+1);
     fitPhoneSlide(slides[i]);
+    fitImages(slides[i]);
     hud.classList.toggle('darkmode', slides[i].classList.contains('dark'));
     if(history.replaceState) history.replaceState(null,'','#'+(i+1));
     startTimer();
@@ -1442,7 +1472,7 @@ ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;col
   prep(slides[idx]);
   requestAnimationFrame(function(){ requestAnimationFrame(function(){
     slides[idx].classList.add('active');
-    setTimeout(function(){ fitPhoneSlide(slides[idx]); }, 300);
+    setTimeout(function(){ fitPhoneSlide(slides[idx]); fitImages(slides[idx]); }, 300);
     pbar.style.width=(h/n*100)+'%';
     cur.textContent=pad(h);
     hud.classList.toggle('darkmode', slides[idx].classList.contains('dark'));
