@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>جمعية مهرجان دوز الدولي للشعر الشعبي «شموع» — ملف الأنشطة والإصدارات</title>
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<style>
+@font-face{font-family:"Scheherazade";src:url("assets/fonts/ScheherazadeNew-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Scheherazade";src:url("assets/fonts/ScheherazadeNew-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Inter";src:url("assets/fonts/Inter.ttf") format("truetype");font-display:swap}
+:root{
+  --paper:#f7f0e1; --paper2:#efe3cb; --ink:#1c2a28; --muted:#6d6252;
+  --green:#10382f; --green2:#1a5346; --gold:#bd8f3e; --gold-l:#e6c27c; --clay:#ae4d29;
+  --s:1;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;background:#0a201c}
+body{font-family:"Segoe UI","Tahoma","Arial",sans-serif;-webkit-font-smoothing:antialiased;color:var(--ink)}
+#viewport{position:fixed;inset:0;overflow:hidden;background:radial-gradient(1200px 700px at 50% 45%,#0f2c26 0%,#081a17 70%,#05110f 100%);cursor:pointer}
+#stage{position:absolute;left:50%;top:50%;width:1600px;height:900px;transform-origin:50% 50%;transform:translate(-50%,-50%) scale(var(--s));overflow:hidden;border-radius:6px;box-shadow:0 60px 120px -40px rgba(0,0,0,.75)}
+.ltr{direction:ltr;unicode-bidi:isolate;font-family:"Inter","Segoe UI",sans-serif}
+
+/* ============ SLIDES ============ */
+.slide{position:absolute;inset:0;padding:64px 92px 112px;display:flex;flex-direction:column;
+  background-color:var(--paper);
+  background-image:radial-gradient(circle at 10% 6%,rgba(189,143,62,.16),transparent 32%),radial-gradient(circle at 94% 98%,rgba(16,56,47,.12),transparent 36%);
+  color:var(--ink);opacity:0;visibility:hidden;
+  transform:translateX(130px) scale(.975);
+  transition:opacity .55s ease,transform 1.05s cubic-bezier(.16,1,.3,1),filter .7s ease,visibility 0s linear .6s;
+  will-change:transform,opacity}
+.slide.active{opacity:1;visibility:visible;transform:none;filter:none;transition:opacity .7s ease .1s,transform 1.1s cubic-bezier(.16,1,.3,1),filter .7s ease,visibility 0s}
+.slide.prev{transform:translateX(-130px) scale(.975)}
+.slide[data-t="zoom"]{transform:scale(.8);filter:blur(10px)}
+.slide[data-t="zoom"].prev{transform:scale(1.08);filter:blur(10px)}
+.slide[data-t="flip"]{transform:perspective(1900px) rotateY(20deg) translateX(110px);transform-origin:100% 50%}
+.slide[data-t="flip"].prev{transform:perspective(1900px) rotateY(-20deg) translateX(-110px);transform-origin:0 50%}
+.slide[data-t="rise"]{transform:translateY(110px) scale(.985)}
+.slide[data-t="rise"].prev{transform:translateY(-110px) scale(.985)}
+.slide.active[data-t]{transform:none;filter:none}
+
+.slide.dark{background-color:#0e302a;color:#f7f0e1;
+  background-image:radial-gradient(900px 620px at 22% 18%,rgba(189,143,62,.22),transparent 60%),radial-gradient(900px 700px at 88% 92%,rgba(26,83,70,.75),transparent 62%),linear-gradient(150deg,#0c2a24,#123c33 55%,#0a241f)}
+.slide.dark .eyebrow{color:var(--gold-l)}
+.slide.dark .eyebrow .num{color:var(--gold-l);border-color:rgba(230,194,124,.5)}
+.slide.dark h2{color:#fbf4e3}
+.slide.dark .card{background:rgba(247,240,225,.06);border-color:rgba(230,194,124,.32);color:#f3ecda;box-shadow:none}
+.slide.dark .lead,.slide.dark p{color:#e9e0cc}
+.slide.dark ul.list li{color:#e6dcc5}
+.slide.dark .card.papercard{background:#f7f0e1;color:#1c2a28;border-color:rgba(189,143,62,.6)}
+.slide.dark .card.papercard h3{color:#17322c}
+.slide.dark .card.papercard p{color:#3d3a32}
+.slide.dark .card.papercard b{color:#17322c}
+.slide.dark ul.list li b{color:#fbf4e3}
+
+/* decorative arch */
+.arch{position:absolute;pointer-events:none;opacity:.5}
+.arch svg{display:block}
+.slide.dark .arch{opacity:.35}
+
+/* reveal */
+.r{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .95s cubic-bezier(.16,1,.3,1)}
+.slide.active .r{opacity:1;transform:none}
+.r.zi{transform:scale(.92)}
+.slide.active .r.zi{transform:none}
+.r.xr{transform:translateX(-46px)}
+.slide.active .r.xr{transform:none}
+
+/* header */
+.head{margin-bottom:30px;position:relative;z-index:2}
+.eyebrow{display:flex;align-items:center;gap:14px;font-size:21px;letter-spacing:.04em;color:var(--clay);font-weight:600;margin-bottom:10px}
+.eyebrow .num{font-family:"Inter",sans-serif;font-size:17px;letter-spacing:.1em;color:var(--gold);border:1.5px solid rgba(189,143,62,.55);border-radius:999px;padding:3px 13px;line-height:1.5}
+.eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--gold);display:inline-block}
+h2{font-family:"Scheherazade",serif;font-weight:700;font-size:66px;line-height:1.16;margin:0;color:#17322c}
+h2 em{font-style:normal;color:var(--clay)}
+.head .hrule{height:3px;width:120px;margin-top:12px;background:linear-gradient(90deg,var(--gold),rgba(189,143,62,0));border-radius:3px}
+.lead{font-size:26px;line-height:1.85;color:#3d3a32;margin:0}
+.small{font-size:19px;line-height:1.7;color:var(--muted)}
+.body{flex:1;min-height:0;position:relative;z-index:2;display:flex;flex-direction:column}
+
+/* generic layouts */
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start;flex:1;min-height:0}
+.cols.c60{grid-template-columns:1.15fr .85fr}
+.cols.c40{grid-template-columns:.85fr 1.15fr}
+.stack{display:flex;flex-direction:column;gap:22px;min-height:0}
+
+.card{background:#fffaf0;border:1px solid rgba(189,143,62,.38);border-radius:18px;padding:24px 28px;box-shadow:0 22px 44px -30px rgba(28,42,40,.5);transition:transform .5s cubic-bezier(.16,1,.3,1),box-shadow .5s,border-color .5s,background .5s}
+.card:hover{transform:translateY(-7px);border-color:var(--gold);box-shadow:0 30px 52px -26px rgba(28,42,40,.55);background:#fffdf6}
+.card h3{font-family:"Scheherazade",serif;font-weight:700;font-size:36px;line-height:1.25;margin:0 0 8px;color:#17322c}
+.card p{font-size:23px;line-height:1.75;margin:0;color:#413d34}
+.card .tag{display:inline-block;font-size:19px;font-weight:600;color:var(--clay);margin-bottom:8px;letter-spacing:.02em}
+
+.chip{display:inline-flex;align-items:center;gap:10px;border:1.5px solid rgba(189,143,62,.55);border-radius:999px;padding:8px 20px;font-size:21px;color:#2b3f38;background:rgba(255,250,240,.7);white-space:nowrap}
+.chip b{font-family:"Inter",sans-serif;font-weight:600;color:var(--clay)}
+.chips{display:flex;flex-wrap:wrap;gap:12px}
+
+ul.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}
+ul.list li{position:relative;padding-right:34px;font-size:25px;line-height:1.7;color:#37352e}
+ul.list li::before{content:"";position:absolute;right:4px;top:17px;width:10px;height:10px;transform:rotate(45deg);background:var(--gold);border-radius:2px}
+ul.list li b{color:#17322c}
+ul.list li .tm{font-family:"Inter",sans-serif;font-size:20px;font-weight:600;color:var(--clay);background:rgba(174,77,41,.08);border-radius:8px;padding:1px 10px;margin-left:8px;display:inline-block;direction:ltr}
+
+/* figures */
+.ph{margin:0;position:relative;border-radius:16px;overflow:hidden;background:#1c2a28;border:1px solid rgba(189,143,62,.5);box-shadow:0 26px 50px -28px rgba(10,25,22,.7)}
+.ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.16,1,.3,1)}
+.ph:hover img{transform:scale(1.06)}
+.ph figcaption{position:absolute;right:0;left:0;bottom:0;padding:26px 18px 10px;font-size:19px;color:#f7f0e1;background:linear-gradient(to top,rgba(8,22,19,.92),rgba(8,22,19,0));text-align:right}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-content:start}
+
+/* number badge */
+.numbadge{font-family:"Inter",sans-serif;font-size:16px;letter-spacing:.12em;color:var(--gold);border:1.5px solid rgba(189,143,62,.5);border-radius:999px;padding:3px 12px;display:inline-block}
+.bigdate{font-family:"Inter",sans-serif;font-weight:700;font-size:78px;line-height:1;color:#17322c;letter-spacing:-.01em;direction:ltr;display:inline-block}
+.bigdate span{color:var(--gold)}
+
+/* ============ COVER ============ */
+.cover{align-items:center;justify-content:center;text-align:center;padding:70px 120px}
+.cover .badge{width:118px;height:118px;border-radius:50%;overflow:hidden;background:#f7f0e1;border:3px solid var(--gold);box-shadow:0 0 0 8px rgba(230,194,124,.14),0 30px 50px -20px rgba(0,0,0,.6);margin-bottom:26px;display:flex;align-items:center;justify-content:center}
+.cover .badge img{width:104%;height:104%;object-fit:contain}
+.cover .kicker-l{font-size:22px;letter-spacing:.14em;color:var(--gold-l);margin:0 0 14px;font-weight:600}
+.cover h1{font-family:"Scheherazade",serif;font-weight:700;font-size:104px;line-height:1.14;margin:0;color:#fbf4e3;text-shadow:0 6px 40px rgba(0,0,0,.35)}
+.cover h1 .q{color:var(--gold-l)}
+.cover .rule{width:190px;height:3px;background:linear-gradient(90deg,transparent,var(--gold-l),transparent);margin:26px auto 22px}
+.cover .sub{font-size:30px;line-height:1.7;color:#e9dfc8;margin:0 auto 30px;max-width:1050px}
+.cover .chips{justify-content:center}
+.cover .chip{background:rgba(247,240,225,.08);border-color:rgba(230,194,124,.45);color:#f3ecda}
+.cover .chip b{color:var(--gold-l)}
+.cover .hint{position:absolute;bottom:96px;right:0;left:0;text-align:center;font-size:19px;color:rgba(247,240,225,.55);letter-spacing:.03em}
+.cover .hint .k{border:1px solid rgba(247,240,225,.35);border-radius:6px;padding:1px 8px;margin:0 4px;font-family:"Inter",sans-serif;font-size:16px}
+
+/* ============ TOC ============ */
+.toc{display:grid;grid-template-columns:1fr 1fr;gap:18px 26px;flex:1;align-content:center}
+.toc-item{display:flex;align-items:center;gap:22px;padding:20px 26px;border-radius:16px;background:rgba(255,250,240,.72);border:1px solid rgba(189,143,62,.32);transition:transform .45s cubic-bezier(.16,1,.3,1),background .45s,border-color .45s,box-shadow .45s;box-shadow:0 16px 34px -28px rgba(28,42,40,.5)}
+.toc-item:hover{transform:translateY(-5px);background:#fffdf6;border-color:var(--gold);box-shadow:0 24px 40px -26px rgba(28,42,40,.5)}
+.toc-item .n{font-family:"Inter",sans-serif;font-weight:700;font-size:34px;color:var(--gold);min-width:58px;line-height:1;direction:ltr}
+.toc-item .t{flex:1}
+.toc-item .t b{display:block;font-family:"Scheherazade",serif;font-weight:700;font-size:37px;line-height:1.25;color:#17322c}
+.toc-item .t span{font-size:20px;color:var(--muted)}
+.toc-item .pg{font-size:18px;color:var(--clay);font-weight:600;border:1.5px solid rgba(174,77,41,.35);border-radius:999px;padding:4px 14px;white-space:nowrap}
+
+/* ============ ID CARD ============ */
+.idcard{background:#fffaf0;border:1px solid rgba(189,143,62,.45);border-radius:22px;padding:10px 0;box-shadow:0 26px 50px -32px rgba(28,42,40,.55);overflow:hidden;position:relative}
+.idcard .row{display:flex;gap:20px;padding:13px 30px;border-bottom:1px dashed rgba(189,143,62,.35);font-size:23px;line-height:1.6}
+.idcard .row:last-child{border-bottom:0}
+.idcard .row .k{color:var(--muted);min-width:200px;font-size:21px}
+.idcard .row .v{color:#1f2e2a;font-weight:600}
+.hex{width:96px;height:96px;border-radius:50%;overflow:hidden;background:#f7f0e1;border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.hex img{width:100%;height:100%;object-fit:contain}
+
+/* ============ BOARD ============ */
+.board{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-top:8px}
+.member{background:#fffaf0;border:1px solid rgba(189,143,62,.4);border-radius:18px;padding:26px 18px 22px;text-align:center;box-shadow:0 22px 44px -30px rgba(28,42,40,.5);transition:transform .5s cubic-bezier(.16,1,.3,1),border-color .5s,box-shadow .5s;position:relative;overflow:hidden}
+.member:hover{transform:translateY(-8px);border-color:var(--gold);box-shadow:0 30px 50px -26px rgba(28,42,40,.5)}
+.member::before{content:"";position:absolute;top:0;right:0;left:0;height:5px;background:linear-gradient(90deg,var(--gold),var(--gold-l),var(--gold))}
+.monogram{width:82px;height:82px;border-radius:50%;margin:6px auto 16px;background:linear-gradient(145deg,#123b33,#1d5a4c);color:var(--gold-l);font-family:"Scheherazade",serif;font-weight:700;font-size:40px;display:flex;align-items:center;justify-content:center;border:2px solid rgba(230,194,124,.6);box-shadow:0 12px 24px -12px rgba(16,56,47,.7)}
+.member b{display:block;font-family:"Scheherazade",serif;font-weight:700;font-size:33px;line-height:1.3;color:#17322c}
+.member span{font-size:19px;color:var(--muted)}
+.statrow{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.stat{background:rgba(16,56,47,.94);color:#f3ecda;border-radius:18px;padding:20px 24px;border:1px solid rgba(230,194,124,.35);transition:transform .5s cubic-bezier(.16,1,.3,1),background .5s}
+.stat:hover{transform:translateY(-6px);background:#154a3f}
+.stat b{display:block;font-family:"Inter",sans-serif;font-weight:700;font-size:46px;line-height:1.1;color:var(--gold-l);direction:ltr;text-align:right}
+.stat span{font-size:21px;color:#e6dcc5}
+
+/* ============ TIMELINE ============ */
+.tl{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;flex:1;align-content:center;position:relative}
+.tl .item{background:#fffaf0;border:1px solid rgba(189,143,62,.36);border-radius:18px;padding:20px 22px 18px;box-shadow:0 20px 40px -30px rgba(28,42,40,.5);transition:transform .5s cubic-bezier(.16,1,.3,1),border-color .5s,box-shadow .5s;position:relative}
+.tl .item:hover{transform:translateY(-7px);border-color:var(--gold);box-shadow:0 28px 46px -26px rgba(28,42,40,.5)}
+.tl .item::after{content:"";position:absolute;top:38px;left:-11px;width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(189,143,62,.18)}
+.tl .item:nth-child(4n+4)::after,.tl .item:nth-child(4n)::after{display:none}
+.tl .d{font-family:"Inter",sans-serif;font-size:19px;font-weight:700;color:var(--clay);letter-spacing:.01em;direction:rtl;margin-bottom:6px;display:flex;align-items:center;gap:8px}
+.tl .d i{width:22px;height:2px;background:var(--gold);display:inline-block}
+.tl .item b{display:block;font-family:"Scheherazade",serif;font-weight:700;font-size:32px;line-height:1.28;color:#17322c}
+.tl .item span{display:block;font-size:19px;line-height:1.6;color:var(--muted);margin-top:4px}
+
+/* ============ PROGRAM DAYS ============ */
+.dayhead{display:flex;align-items:baseline;gap:22px;margin-bottom:16px}
+.dayhead .dn{font-family:"Scheherazade",serif;font-weight:700;font-size:56px;line-height:1.1;color:#17322c}
+.dayhead .dd{font-family:"Inter",sans-serif;font-size:21px;font-weight:600;color:var(--clay);letter-spacing:.02em}
+.dayhead .badge2{margin-right:auto;font-size:19px;color:var(--muted);border:1.5px solid rgba(189,143,62,.45);padding:4px 16px;border-radius:999px}
+
+/* ============ QUOTE ============ */
+.quote{background:linear-gradient(140deg,#123b33,#1b5548);color:#f7f0e1;border-radius:22px;padding:40px 44px;position:relative;overflow:hidden;border:1px solid rgba(230,194,124,.4);box-shadow:0 30px 60px -34px rgba(8,25,21,.8)}
+.quote::before{content:"”";position:absolute;left:26px;top:-30px;font-family:"Scheherazade",serif;font-size:240px;color:rgba(230,194,124,.16);line-height:1}
+.quote p{font-family:"Scheherazade",serif;font-size:52px;line-height:1.55;margin:0 0 16px;color:#fbf4e3;position:relative}
+.quote cite{font-style:normal;font-size:22px;color:var(--gold-l)}
+
+/* ============ PILLARS / MINI CARDS ============ */
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.pillar{background:#fffaf0;border:1px solid rgba(189,143,62,.36);border-radius:16px;padding:18px 20px;text-align:center;transition:transform .5s cubic-bezier(.16,1,.3,1),border-color .5s}
+.pillar:hover{transform:translateY(-6px);border-color:var(--gold)}
+.pillar .ic{font-size:30px;line-height:1;margin-bottom:6px;color:var(--clay)}
+.pillar b{display:block;font-family:"Scheherazade",serif;font-weight:700;font-size:32px;line-height:1.25;color:#17322c}
+.pillar span{font-size:18px;color:var(--muted)}
+
+/* ============ CLOSING ============ */
+.contact{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.contact .card{padding:20px 24px}
+.contact .card .tag{display:block;font-size:18px;color:var(--gold-l);opacity:.9;margin-bottom:4px}
+.contact .card p{font-size:22px;line-height:1.5;word-break:break-word;color:#f3ecda}
+
+/* ============ HUD ============ */
+.hud{position:absolute;inset:0;pointer-events:none;z-index:50}
+.progress{position:absolute;top:0;right:0;left:0;height:6px;background:rgba(16,56,47,.12)}
+.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold-l));transition:width .7s cubic-bezier(.16,1,.3,1);border-radius:0 4px 4px 0}
+.botbar{position:absolute;right:40px;left:40px;bottom:26px;display:flex;align-items:center;justify-content:space-between;pointer-events:none}
+.brand{display:flex;align-items:center;gap:12px;font-size:19px;letter-spacing:.03em;color:var(--muted);transition:color .5s}
+.hud.darkmode .brand,.hud.darkmode .counter{color:rgba(247,240,225,.75)}
+.hud.darkmode .nbtn{border-color:rgba(230,194,124,.5);color:#f3ecda;background:rgba(247,240,225,.08)}
+.hud.darkmode .nbtn:hover{background:var(--gold);color:#123b33;border-color:var(--gold)}
+.hud.darkmode .progress{background:rgba(247,240,225,.14)}
+.brand b{font-family:"Scheherazade",serif;font-size:26px;color:var(--gold);font-weight:700}
+.nav{display:flex;align-items:center;gap:14px;pointer-events:auto}
+.nbtn{width:50px;height:50px;border-radius:50%;border:1.5px solid rgba(189,143,62,.55);background:rgba(255,250,240,.85);color:#17322c;font-size:22px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .35s ease;font-family:"Inter",sans-serif;box-shadow:0 14px 26px -18px rgba(20,45,40,.6)}
+.nbtn:hover{background:var(--gold);color:#fff;border-color:var(--gold);transform:translateY(-3px)}
+.nbtn:active{transform:scale(.94)}
+.counter{font-family:"Inter",sans-serif;font-size:21px;letter-spacing:.06em;color:var(--muted);min-width:96px;text-align:left;direction:ltr}
+.counter b{color:var(--clay);font-weight:700}
+.hud.darkmode .counter b{color:var(--gold-l)}
+.dots{display:flex;gap:7px;margin-right:10px}
+.dots i{width:7px;height:7px;border-radius:50%;background:rgba(189,143,62,.35);transition:all .4s}
+.dots i.on{background:var(--gold);width:20px;border-radius:6px}
+/* auto-slide control */
+.auto{position:relative;display:flex;align-items:center;gap:10px}
+.autobtn{position:relative;width:58px;height:58px;padding:0;border:0;background:none;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:transform .35s ease;-webkit-appearance:none;appearance:none;outline:none;font:inherit}
+.autobtn:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:50%}
+.autobtn:active{transform:scale(.94)}
+.autobtn .ring{position:absolute;inset:0;width:58px;height:58px;transform:rotate(-90deg);pointer-events:none}
+.ring-bg{fill:none;stroke:rgba(189,143,62,.25);stroke-width:3}
+.ring-fg{fill:none;stroke:var(--gold);stroke-width:3.4;stroke-linecap:round}
+.autobtn .disc{width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(189,143,62,.55);background:rgba(255,250,240,.85);color:#17322c;display:flex;align-items:center;justify-content:center;transition:all .35s ease;box-shadow:0 14px 26px -18px rgba(20,45,40,.6)}
+.autobtn:hover .disc{background:var(--gold);color:#fff;border-color:var(--gold)}
+.autobtn .disc svg{display:none}
+.autobtn:not(.paused):not(.end) .i-pause{display:block}
+.autobtn.paused:not(.end) .i-play{display:block}
+.autobtn.end .i-replay{display:block}
+.autobtn.paused .ring-fg{opacity:.4}
+.autobtn.end .ring{opacity:.3}
+.hud.darkmode .ring-bg{stroke:rgba(230,194,124,.25)}
+.hud.darkmode .ring-fg{stroke:var(--gold-l)}
+.hud.darkmode .autobtn .disc{background:rgba(247,240,225,.08);color:#f3ecda;border-color:rgba(230,194,124,.5)}
+.hud.darkmode .autobtn:hover .disc{background:var(--gold);color:#123b33;border-color:var(--gold)}
+.endbadge{font-family:"Scheherazade",serif;font-size:22px;font-weight:700;color:var(--clay);padding:3px 16px;border:1.5px solid rgba(189,143,62,.55);border-radius:999px;background:rgba(255,250,240,.8);line-height:1.5}
+.endbadge[hidden]{display:none}
+.hud.darkmode .endbadge{color:var(--gold-l);background:rgba(247,240,225,.08);border-color:rgba(230,194,124,.5)}
+.nbtn,.autobtn{touch-action:manipulation}
+.full-link{display:inline-block;margin-top:20px;padding:10px 26px;border-radius:999px;border:1.5px solid rgba(230,194,124,.55);color:#f3ecda;text-decoration:none;font-size:19px;letter-spacing:.02em;transition:all .35s ease;background:rgba(247,240,225,.06)}
+.full-link:hover{background:var(--gold);color:#123b33;border-color:var(--gold)}
+.nbtn.tofull{text-decoration:none;font-size:15px;font-weight:700;font-family:"Inter",sans-serif;color:var(--gold)}
+.hud.darkmode .nbtn.tofull{color:var(--gold-l)}
+
+/* ============ PHONE / NARROW SCREENS ============ */
+@media (max-width:820px), (max-height:560px){
+  #stage{position:fixed;left:0;top:0;width:100%;height:100%;transform:none;border-radius:0;box-shadow:none}
+  .slide{padding:72px 18px 104px;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;display:block}
+  .slide .arch{display:none}
+  .head{margin-bottom:14px}
+  .eyebrow{font-size:13.5px;gap:8px;margin-bottom:4px;flex-wrap:wrap}
+  .eyebrow .num{font-size:11.5px;padding:2px 9px}
+  h2{font-size:34px;line-height:1.25}
+  .head .hrule{margin-top:8px;width:90px}
+  .lead{font-size:17px;line-height:1.8}
+  .small{font-size:14px;line-height:1.65}
+  .body{display:block}
+  .cols,.cols.c60,.cols.c40{grid-template-columns:1fr;gap:16px}
+  .stack{gap:14px}
+  .card{padding:15px 16px;border-radius:14px}
+  .card h3{font-size:25px;line-height:1.3;margin-bottom:4px}
+  .card p{font-size:16px;line-height:1.7}
+  .card .tag{font-size:13px;margin-bottom:4px}
+  .chip{font-size:13px;padding:5px 12px;gap:6px}
+  .chips{gap:8px}
+  ul.list{gap:10px}
+  ul.list li{font-size:16px;line-height:1.65;padding-right:24px}
+  ul.list li::before{top:11px;width:8px;height:8px;right:3px}
+  ul.list li .tm{font-size:14px;padding:0 7px;margin-left:4px}
+  .ph{border-radius:12px;height:auto!important;max-height:44vh}
+  .ph img{height:auto;max-height:44vh;width:100%;object-fit:cover}
+  .ph img[style*="contain"]{object-fit:contain!important;height:22vh!important;padding:10px!important}
+  .ph figcaption{font-size:13px;padding:18px 12px 8px}
+  .grid2{gap:10px}
+  .grid4,.gallery{grid-template-columns:1fr 1fr;gap:10px}
+  .gallery{align-content:start}
+  .bigdate{font-size:48px}
+  .numbadge{font-size:12px;padding:2px 9px}
+  /* cover */
+  .cover{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;padding:86px 22px 112px}
+  .cover .badge{width:84px;height:84px;margin-bottom:16px;border-width:2px}
+  .cover .kicker-l{font-size:12.5px;margin-bottom:8px;letter-spacing:.06em}
+  .cover h1{font-size:44px;line-height:1.22}
+  .cover .rule{width:120px;margin:16px auto 14px}
+  .cover .sub{font-size:16.5px;line-height:1.8;margin-bottom:18px}
+  .cover .chips{gap:7px}
+  .cover .chip{font-size:12.5px;padding:5px 11px}
+  .cover .hint{display:none}
+  .full-link{font-size:13px;padding:7px 16px;margin-top:12px}
+  /* toc */
+  .toc{display:flex;flex-direction:column;gap:9px}
+  .toc-item{padding:12px 14px;gap:12px;border-radius:12px}
+  .toc-item .n{font-size:22px;min-width:34px}
+  .toc-item .t b{font-size:24px}
+  .toc-item .t span{font-size:13px}
+  .toc-item .pg{font-size:11.5px;padding:2px 9px}
+  /* id card */
+  .idcard{border-radius:16px;padding:6px 0}
+  .idcard .row{flex-direction:column;gap:0;padding:9px 16px;font-size:16px}
+  .idcard .row .k{min-width:0;font-size:12.5px}
+  /* board */
+  .board{grid-template-columns:repeat(3,1fr);gap:9px;margin-top:4px}
+  .member{padding:12px 6px;border-radius:12px}
+  .monogram{width:48px;height:48px;font-size:24px;margin:2px auto 6px}
+  .member b{font-size:19px}
+  .member span{font-size:11.5px}
+  .statrow{gap:8px}
+  .stat{padding:12px 10px;border-radius:12px}
+  .stat b{font-size:24px}
+  .stat span{font-size:12px;line-height:1.5}
+  /* timeline */
+  .tl{grid-template-columns:1fr 1fr;gap:9px;align-content:start}
+  .tl .item{padding:11px 11px 10px;border-radius:12px}
+  .tl .item::after{display:none}
+  .tl .d{font-size:12.5px;margin-bottom:3px;gap:5px}
+  .tl .d i{width:12px}
+  .tl .item b{font-size:21px}
+  .tl .item span{font-size:12.5px}
+  /* days */
+  .dayhead{gap:10px;margin-bottom:10px;flex-wrap:wrap}
+  .dayhead .dn{font-size:38px}
+  .dayhead .dd{font-size:14px}
+  .dayhead .badge2{font-size:12px;padding:2px 10px}
+  /* quote */
+  .quote{padding:20px 18px 18px;border-radius:16px}
+  .quote::before{font-size:130px;top:-14px;left:10px}
+  .quote p{font-size:26px;line-height:1.6;margin-bottom:10px}
+  .quote cite{font-size:15px}
+  /* pillars */
+  .pillars{grid-template-columns:1fr 1fr;gap:10px}
+  .pillar{padding:12px 10px;border-radius:12px}
+  .pillar .ic{font-size:24px;margin-bottom:2px}
+  .pillar b{font-size:22px}
+  .pillar span{font-size:12.5px}
+  /* contact */
+  .contact{grid-template-columns:1fr;gap:9px}
+  .contact .card{padding:12px 14px}
+  .contact .card .tag{font-size:12.5px;margin-bottom:2px}
+  .contact .card p{font-size:15px}
+  /* hud on phone */
+  .hud{position:fixed}
+  .botbar{right:0;left:0;bottom:0;justify-content:center;padding:8px 10px calc(10px + env(safe-area-inset-bottom,0px))}
+  .brand{display:none}
+  .nav{gap:8px;background:rgba(247,240,225,.92);border:1px solid rgba(189,143,62,.4);border-radius:999px;padding:5px 10px;box-shadow:0 10px 24px -14px rgba(0,0,0,.55);transition:background .4s,border-color .4s}
+  .hud.darkmode .nav{background:rgba(14,48,42,.92);border-color:rgba(230,194,124,.4)}
+  .nbtn{width:42px;height:42px;font-size:19px;box-shadow:none}
+  .nbtn:hover{transform:none}
+  .counter{font-size:16px;min-width:62px}
+  .auto{gap:6px}
+  .autobtn{width:50px;height:50px}
+  .autobtn .ring{width:50px;height:50px}
+  .autobtn .disc{width:38px;height:38px;box-shadow:none}
+  .endbadge{font-size:17px;padding:2px 12px}
+}
+</style>
+</head>
+<body>
+<div id="viewport">
+<div id="stage" dir="rtl">
+
+<!-- ===== 01 COVER ===== -->
+<section class="slide dark cover" data-t="zoom">
+  <div class="arch" style="inset:0">
+    <svg width="1600" height="900" viewBox="0 0 1600 900" fill="none">
+      <g stroke="#e6c27c" stroke-width="1.4">
+        <path d="M800 40 C 1000 40 1170 200 1170 420 L1170 860"/>
+        <path d="M800 40 C 600 40 430 200 430 420 L430 860"/>
+        <path d="M800 110 C 950 110 1090 240 1090 430 L1090 860"/>
+        <path d="M800 110 C 650 110 510 240 510 430 L510 860"/>
+        <circle cx="800" cy="40" r="5" fill="#e6c27c"/>
+      </g>
+    </svg>
+  </div>
+  <div class="r zi" style="display:flex;flex-direction:column;align-items:center">
+    <div class="badge"><img src="assets/logo.png" alt="شعار جمعية مهرجان دوز الدولي للشعر الشعبي"></div>
+    <p class="kicker-l ltr" style="direction:rtl;font-family:'Segoe UI',sans-serif">ملف الأنشطة والإصدارات · 2024 — 2027</p>
+    <h1>جمعية مهرجان دوز الدولي<br>للشعر الشعبي <span class="q">«شموع»</span></h1>
+    <div class="rule"></div>
+    <p class="sub">ملف توثيقي: ثلاث سنوات من العمل الثقافي في واحة دوز — سهرات، وملتقيات، ودورات، وإصدارات</p>
+    <div class="chips">
+      <span class="chip"><b>75</b> صفحة</span>
+      <span class="chip"><b>8</b> محطات</span>
+      <span class="chip"><b>2024</b> — <b>2027</b></span>
+      <span class="chip">جمعية ثقافية · دوز — تونس</span>
+    </div>
+    <a class="full-link" href="index.html">عرض النسخة الكاملة · 75 صفحة</a>
+  </div>
+  <div class="hint"><span class="k">→</span> أو <span class="k">Space</span> للانتقال · <span class="k">←</span> للرجوع · <span class="k">P</span> للإيقاف المؤقت</div>
+</section>
+
+<!-- ===== 02 TOC ===== -->
+<section class="slide" data-t="rise">
+  <header class="head r">
+    <div class="eyebrow"><span class="num">00</span><span class="dot"></span><span>الفهرس</span></div>
+    <h2>ثمانية محطات في ملف واحد</h2>
+    <div class="hrule"></div>
+  </header>
+  <div class="body">
+    <div class="toc">
+      <div class="toc-item r"><span class="n">01</span><div class="t"><b>البطاقة التعريفية والهيئة المديرة</b><span>الاسم، الأهداف، التأسيس، الأعضاء</span></div><span class="pg">ص 1 – 2</span></div>
+      <div class="toc-item r"><span class="n">02</span><div class="t"><b>الجلسة العامة العادية</b><span>07 فيفري 2026 · دار الثقافة بدوز</span></div><span class="pg">ص 3 – 4</span></div>
+      <div class="toc-item r"><span class="n">03</span><div class="t"><b>السهرات الرمضانية عن بعد</b><span>فيفري 2026 · عبر Google Meet</span></div><span class="pg">ص 5 – 11</span></div>
+      <div class="toc-item r"><span class="n">04</span><div class="t"><b>اليوم العالمي للشعر</b><span>21 مارس 2026 · أبو القاسم الشابي</span></div><span class="pg">ص 12 – 15</span></div>
+      <div class="toc-item r"><span class="n">05</span><div class="t"><b>ليالي قصر غيلان للتراث</b><span>08 – 10 ماي 2026 · قصر غيلان</span></div><span class="pg">ص 16 – 25</span></div>
+      <div class="toc-item r"><span class="n">06</span><div class="t"><b>الدورة العاشرة لمهرجان دوز</b><span>28 أكتوبر – 01 نوفمبر 2026</span></div><span class="pg">ص 26 – 60</span></div>
+      <div class="toc-item r"><span class="n">07</span><div class="t"><b>احتفالية النصف قرن من الشعر</b><span>28 نوفمبر 2026 · البشير عبد العظيم</span></div><span class="pg">ص 61 – 70</span></div>
+      <div class="toc-item r"><span class="n">08</span><div class="t"><b>إصدارات الجمعية</b><span>كتاب الندوة · مجلة «شموع»</span></div><span class="pg">ص 71 – 75</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 03 ASSOCIATION CARD ===== -->
+<section class="slide" data-t="flip">
+  <header class="head r">
+    <div class="eyebrow"><span class="num">01</span><span class="dot"></span><span>البطاقة التعريفية</span></div>
+    <h2>من نحن؟</h2>
+    <div class="hrule"></div>
+  </header>
+  <div class="body">
+    <div class="cols c60">
+      <div class="idcard r">
+        <div class="row"><span class="k">الاسم</span><span class="v">جمعية مهرجان دوز الدولي للشعر الشعبي «شموع»</span></div>
+        <div class="row"><span class="k">الصفة</span><span class="v">جمعية ثقافية</span></div>
+        <div class="row"><span class="k">الرائد الرسمي</span><span class="v">العدد 21 بتاريخ 16 فيفري 2024</span></div>
+        <div class="row"><span class="k">التأسيس</span><span class="v">جلسة عامة عادية تأسيسية يوم 16 فيفري 2024</span></div>
+        <div class="row"><span class="k">الهيئة المديرة</span><span class="v">15 عضوًا</span></div>
+        <div class="row"><span class="k">المقر الاجتماعي</span><span class="v">محل عدد 01، المركب التجاري بدوز — محطة النقل البري، ص.ب 147 دوز 4260</span></div>
+        <div class="row"><span class="k">الهاتف</span><span class="v ltr" style="text-align:right;direction:rtl">93415416 · واتساب: 0021698962032</span></div>
+        <div class="row"><span class="k">البريد الإلكتروني</span><span class="v ltr" style="text-align:right;font-size:21px">fidouz@gmail.com</span></div>
+      </div>
+      <div class="stack">
+        <div class="card r">
+          <span class="tag">الأهداف</span>
+          <ul class="list" style="gap:8px">
+            <li style="font-size:22px;padding-right:30px">المساهمة في تنظيم مهرجان دوز الدولي للشعر الشعبي</li>
+            <li style="font-size:22px;padding-right:30px">المساهمة في المحافظة على التراث الشعبي التونسي</li>
+            <li style="font-size:22px;padding-right:30px">تشجيع الشعراء الشعبيين والباحثين على الإنتاج ونشر التعريف بهم</li>
+            <li style="font-size:22px;padding-right:30px">ربط علاقات مع جمعيات مماثلة في الأهداف</li>
+          </ul>
+        </div>
+        <div class="card r" style="display:flex;align-items:center;gap:20px">
+          <div class="hex"><img src="assets/logo.png" alt="الشعار"></div>
+          <div>
+            <p style="font-family:'Scheherazade',serif;font-size:38px;line-height:1.25;color:#17322c;font-weight:700">شعار الجمعية</p>
+            <p class="small" style="font-size:20px">يوتيوب: <span class="ltr">@festivalpoesie6245</span> · فيسبوك: <span class="ltr">FDouzipp</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 04 BOARD ===== -->
+<section class="slide" data-t="rise">
+  <header class="head r">
+    <div class="eyebrow"><span class="num">01</span><span class="dot"></span><span>الهيئة المديرة</span></div>
+    <h2>الهيئة المديرة للجمعية</h2>
+    <div class="hrule"></div>
+  </header>
+  <div class="body">
+    <div class="board">
+      <div class="member r"><div class="monogram">ر</div><b>رمزي بن خليفة</b><span>عضو الهيئة المديرة</span></div>
+      <div class="member r"><div class="monogram">ع</div><b>عز الدين بن الطيب</b><span>عضو الهيئة المديرة</span></div>
+      <div class="member r"><div class="monogram">ع</div><b>عبد الله بن مرزوق</b><span>عضو الهيئة المديرة</span></div>
+      <div class="member r"><div class="monogram">م</div><b>مختار بن جمعة</b><span>عضو الهيئة المديرة</span></div>
+      <div class="member r"><div class="monogram">م</div><b>مريم عبد النور</b><span>عضو الهيئة المديرة</span></div>
+    </div>
+    <div class="statrow r" style="margin-top:30px">
+      <div class="stat"><b>15</b><span>عضوًا في الهيئة المديرة</span></div>
+      <div class="stat"><b>2024</b><span>سنة تأسيس الجمعية (16 فيفري)</span></div>
+      <div class="stat"><b>04</b><span>أهداف ورؤية في خدمة الشعر الشعبي والتراث</span></div>
+    </div>
+    <p class="small r" style="margin-top:22px">رئيس الجمعية: الأستاذ عبد المنعم بن الطيب — «شموع»: اسم الجمعية واسم مجلتها الفصلية.</p>
+  </div>
+</section>
+
+<!-- ===== 05 TIMELINE ===== -->
+<section class="slide" data-t="slide">
+  <header class="head r">
+    <div class="eyebrow"><span class="num">01</span><span class="dot"></span><span>المسار الزمني</span></div>
+    <h2>محطات سنة 2026</h2>
+    <div class="hrule"></div>
+  </header>
+  <div class="body">
+    <div class="tl">
+      <div class="item r"><div class="d">16 فيفري 2024</div><b>الجلسة التأسيسية</b><span>تأسيس الجمعية</span></div>
+      <div class="item r"><div class="d">07 فيفري 2026</div><b>الجلسة العامة العادية</b><span>دار الثقافة بدوز</span></div>
+      <div class="item r"><div class="d">20 – 27 فيفري 2026</div><b>السهرات الرمضانية</b><span>عن بعد · 4 سهرات</span></div>
+      <div class="item r"><div class="d">21 مارس 2026</div><b>اليوم العالمي للشعر</b><span>احتفاء بأبي القاسم الشابي</span></div>
+      <div class="item r"><div class="d">08 – 10 ماي 2026</div><b>ليالي قصر غيلان للتراث</b><span>عروض فنية وتراثية</span></div>
+      <div class="item r"><div class="d">28 أكتوبر – 01 نوفمبر 2026</div><b>الدورة العاشرة للمهرجان</b><span>سهرات · معارض · ندوات · مسابقات</span></div>
+      <div class="item r"><div class="d">28 نوفمبر 2026</div><b>احتفالية النصف قرن من الشعر</b><span>الشاعر البشير عبد العظيم</span></div>
+      <div class="item r"><div class="d">جانفي 2027</div><b>صدور مجلة «شموع»</b><span>العدد 01</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 06 GENERAL ASSEMBLY ===== -->
+<section class="slide" data-t="zoom">
+  <header class="head r">
+    <div class="eyebrow"><span class="num">02</span><span class="dot"></span><span>الحوكمة</span></div>
+    <h2>الجلسة العامة العادية</h2>
+    <div class="hrule"></div>
+  </header>
+  <div class="body">
+    <div class="cols">
+      <div class="stack">
+        <div class="card r" style="padding:34px 36px">
+          <span class="tag">الموعد</span>
+          <div class="bigdate">07<span>.</span>02<span>.</span>2026</div>
+          <p style="margin-top:14px;font-size:26px">السبت 07 فيفري 2026 — دار الثقافة بدوز</p>
+        </div>
+        <div class="ph r" style="height:200px"><img src="assets/p03_1.jpg" alt="شعار الجمعية" style="object-fit:contain;background:#f7f0e1;padding:14px"><figcaption>شعار جمعية «شموع»</figcaption></div>
+      </div>
+      <div class="stack">
+        <div class="card r">
+          <span class="tag">في الملف</span>
+          <h3>مقتطفات من الجلسة</h3>
+          <p>عقدت الجمعية جلستها العامة العادية يوم 07 فيفري 2026 بدار الثقافة بدوز، وقدّم الملف مقتطفات من الجلسة.</p>
+        </div>
+        <div class="card r">
+          <span class="tag">توثيق</span>
+          <h3>صور من الجلسة</h3>
+          <p>وثّق الملف صورًا للحضور وأعضاء الهيئة المديرة أثناء أشغال الجلسة.</p>
+        </div>
+        <div class="card r">
+          <span class="tag">السابقة</span>
+          <h3>الجلسة التأسيسية — 16 فيفري 2024</h3>
+          <p>أول جلسة عامة عادية تأسيسية للجمعية، وبها انطلق العمل بمقتضى الرائد الرسمي عدد 21.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 07 RAMADAN REMOTE NIGHTS ===== -->
+<section class="slide" data-t="flip">
+  <header class="head r">
+    <div class="eyebrow"><span class="num">03</span><span class="dot"></span><span>السهرات الرمضانية عن بعد · فيفري 2026</span></div>
+    <h2>رمضان عن بعد: الشعر يلتقي عبر الشاشة</h2>
+    <div class="hrule"></div>
+  </header>
+  <div class="body">
+    <div class="cols c60">
+      <div class="stack">
+        <p class="lead r">سلسلة سهرات رمضانية عن بعد، عبر تطبيق <b>Google Meet</b>، بثّت على مدار الشهر الكريم على الساعة <span class="ltr" style="font-family:'Inter',sans-serif;font-weight:600">21:30</span> بتوقيت تونس.</p>
+        <div class="chips r">
+          <span class="chip"><b>4</b> سهرات</span>
+          <span class="chip"><b>Google Meet</b></span>
+          <span class="chip"><b>21:30</b> بتوقيت تونس</span>
+          <span class="chip">شعراء من تونس · الجزائر · الأردن · موريتانيا</span>
+        </div>
+        <div class="card r">
+          <span class="tag">مواعيد السهرات</span>
+          <div class="chips" style="gap:10px;margin-top:6px">
+            <span class="chip"><b>الجمعة 20</b> فيفري</span>
+            <span class="chip"><b>الأحد 22</b> فيفري</span>
+            <span class="chip"><b>الأربعاء 25</b> فيفري</span>
+            <span class="chip"><b>الجمعة 27</b> فيفري</span>
+          </div>
+        </div>
+        <ul class="list r">
+          <li>أمسيات شعرية بعنوان <b>«عطر الحروف»</b> بمشاركة شعراء من تونس وخارجها.</li>
+        </ul>
+      </div>
+      <div class="stack">
+        <div class="ph r" style="height:420px"><img src="assets/p12_1.jpg" alt="شعار الجمعية" style="object-fit:contain;background:#f7f0e1;padding:30px"><figcaption>سهرات رمضانية عن بعد · دعوات ومشاركات</figcaption></div>
+        <p class="small r">مقتطفات من دعوات السهرات وبطاقات الضيوف كما وردت في الملف.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 08 WORLD POETRY DAY ===== -->
+<section class="slide" data-t="rise">
+  <header class="head r">
+    <div class="eyebrow"><span class="num">04</span><span class="dot"></span><span>اليوم العالمي للشعر · 21 مارس 2026</span></div>
+    <h2>احتفاء بأبي القاسم الشابي</h2>
+    <div class="hrule"></div>
+  </header>
+  <div class="body">
+    <div class="cols">
+      <div class="stack">
+        <div class="quote r zi">
+          <p>وإذا الشعبُ يومًا أراد الحياة<br>فلا بدّ أن يستجيبَ القدرْ</p>
+          <cite>أبو القاسم الشابي — من قصيدة «إرادة الحياة»</cite>
+        </div>
+        <div class="chips r">
+          <span class="chip"><b>21</b> مارس 2026</span>
+          <span class="chip">شاعر تونس الخالد</span>
+          <span class="chip"><span class="ltr">1909 – 1934</span></span>
+        </div>
+      </div>
+      <div class="stack">
+        <div class="card r">
+          <span class="tag">المحطة</span>
+          <h3>ملف خاص بالشاعر</h3>
+          <p>أعدّت الجمعية في اليوم العالمي للشعر ملفًا خاصًا بأبي القاسم الشابي، شاعر تونس الخالد، بورتريه وقصائد.</p>
+        </div>
+        <div class="card r">
+          <span class="tag">قصائد إهداء</span>
+          <h3>كلمة الشعراء</h3>
+          <p>نصوص شعرية إهداء إلى روح الشابي، من الشعراء الذين شاركوا في الاحتفاء (ص 13 – 15).</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 09 GHILANE NIGHTS ===== -->
+<section class="slide" data-t="slide">
+  <header class="head r">
+    <div class="eyebrow"><span class="num">05</span><span class="dot"></span><span>ليالي قصر غيلان للتراث · 08 – 10 ماي 2026</span></div>
+    <h2>ثلاث ليال في قصر غيلان</h2>
+    <div class="hrule"></div>
+  </header>
+  <div class="body">
+    <div class="cols">
+      <div class="stack">
+        <ul class="list r">
+          <li><span class="tm">الجمعة 08 ماي · 18:15</span> <b>عرض الحكواتي</b> — الفنان صالح الضويمري المرزوقي</li>
+          <li><span class="tm">الجمعة 08 ماي · 18:45</span> <b>عرض طائفة غبنتن</b> — فنون شعبية من الجنوب</li>
+          <li><span class="tm">الجمعة 08 ماي · 21:00</span> <b>عرض «حسن القطا»</b> — تخليدًا لأعمال فقيد الأغنية البدوية بلقاسم بوقنة</li>
+          <li><span class="tm">السبت 09 ماي · 17:30</span> <b>عرض المحفل</b> — الفنان الهادي عبد الظاهر وفرقة النجوم الخمسة للفنون الشعبية</li>
+          <li><span class="tm">الأحد 10 ماي · 16:15</span> <b>عرض الفانتازيا والفروسية</b></li>
+        </ul>
+        <div class="card r">
+          <span class="tag">الفضاء</span>
+          <p>ليالي تراثية بفضاء <b>قصر غيلان</b>: عروض حكواتية ومحافل وفنون شعبية وفانتازيا (ص 16 – 25).</p>
+        </div>
+      </div>
+      <div class="gallery" style="gap:12px">
+        <figure class="ph r" style="height:266px"><img src="assets/p21_0.jpg" alt="عرض الحكواتي"><figcaption>عرض الحكواتي — الجمعة 08 ماي 2026</figcaption></figure>
+        <figure class="ph r" style="height:266px"><img src="assets/p21_1.jpg" alt="عرض طائفة غبنتن"><figcaption>عرض طائفة غبنتن — الجمعة 08 ماي 2026</figcaption></figure>
+        <figure class="ph r" style="height:266px"><img src="assets/p21_2.jpg" alt="عرض حسن القطا"><figcaption>عرض «حسن القطا» — الجمعة 08 ماي 2026</figcaption></figure>
+        <figure class="ph r" style="height:266px"><img src="assets/p21_3.jpg" alt="عرض المحفل"><figcaption>عرض المحفل — السبت 09 ماي 2026</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 10 FESTIVAL OVERVIEW ===== -->
+<section class="slide dark" data-t="zoom">
+  <header class="head r">
+    <div class="eyebrow"><span class="num">06</span><span class="dot"></span><span>الدورة العاشرة · 30 أكتوبر – 01 نوفمبر 2026</span></div>
+    <h2>مهرجان دوز الدولي للشعر الشعبي — الدورة العاشرة</h2>
+    <div class="hrule"></div>
+  </header>
+  <div class="body">
+    <div class="cols c60">
+      <div class="stack">
+        <p class="lead r">أربعة محاور كبرى تجتمع في فضاء <b>دار الثقافة محمد المرزوقي بدوز</b>، وبرنامج يمتد من 28 أكتوبر إلى 01 نوفمبر 2026: <b>سهرات</b> فنية و<b>معارض</b> للتراث والتمور و<b>ندوات</b> علمية و<b>مسابقات</b> شعرية دولية.</p>
+        <div class="pillars r">
+          <div class="pillar"><div class="ic">♪</div><b>سهرات</b><span>فنون وأمسيات شعرية</span></div>
+          <div class="pillar"><div class="ic">◈</div><b>معارض</b><span>تراث · تمور · صناعات تقليدية</span></div>
+          <div class="pillar"><div class="ic">✦</div><b>ندوات</b><span>فكرية وعلمية</span></div>
+          <div class="pillar"><div class="ic">✎</div><b>مسابقات</b><span>المسابقة الشعرية الدولية</span></div>
+        </div>
+        <div class="chips r">
+          <span class="chip" style="background:rgba(247,240,225,.08);border-color:rgba(230,194,124,.45);color:#f3ecda"><b style="color:var(--gold-l)">28</b> أكتوبر: انطلاق الأنشطة</span>
+          <span class="chip" style="background:rgba(247,240,225,.08);border-color:rgba(230,194,124,.45);color:#f3ecda"><b style="color:var(--gold-l)">30</b> أكتوبر: الافتتاح الرسمي</span>
+          <span class="chip" style="background:rgba(247,240,225,.08);border-color:rgba(230,194,124,.45);color:#f3ecda"><b style="color:var(--gold-l)">01</b> نوفمبر: الاختتام</span>
+        </div>
+      </div>
+      <div class="stack" style="display:grid;grid-template-columns:1fr 1fr;gap:16px;align-content:start">
+        <figure class="ph r" style="height:420px"><img src="assets/p27_1.jpg" alt="ملصق الدورة العاشرة"></figure>
+        <figure class="ph r" style="height:420px;grid-column:span 1"><img src="assets/p27_0.jpg" alt="برنامج الدورة العاشرة" style="object-position:left center"></figure>
+        <p class="small r" style="grid-column:1/3;color:#d9cfb8;margin:0">الملصق الرسمي للدورة وبرنامج الأيام الخمسة كما صدرا عن الجمعية.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 11 PRE-FESTIVAL DAYS ===== -->
+<section class="slide" data-t="rise">
+  <header class="head r">
+    <div class="eyebrow"><span class="num">06</span><span class="dot"></span><span>برنامج الدورة العاشرة</span></div>
+    <h2>الأربعاء 28 والخميس 29 أكتوبر</h2>
+    <div class="hrule"></div>
+  </header>
+  <div class="body">
+    <div class="cols c60">
+      <div class="stack">
+        <div class="card r">
+          <span class="tag">الأربعاء 28 أكتوبر — الأنشطة المصاحبة</span>
+          <ul class="list">
+            <li><span class="tm">09:30</span> <b>مسابقة الشاعر الصغير</b> حول «النظافة والعناية بالبيئة» بدار الثقافة محمد المرزوقي بدوز</li>
+            <li><span class="tm">09:30</span> <b>مسابقة الرسم</b> حول «الوقاية من السلوكيات المحفوفة بالمخاطر» مع المندوبية الجهوية للتربية بقبلي والمندوبية الجهوية للأسرة والعمران البشري بقبلي</li>
+            <li><span class="tm">20:00</span> <b>سهرة «عرق التراث»</b> بمشاركة فرقة من فناني الجهة</li>
+          </ul>
+        </div>
+        <div class="card r">
+          <span class="tag">الخميس 29 أكتوبر</span>
+          <ul class="list">
+            <li><span class="tm">20:00</span> <b>سهرة «عرق التراث»</b> بدار الثقافة محمد المرزوقي بدوز</li>
+          </ul>
+        </div>
+      </div>
+      <div class="stack">
+        <figure class="ph r" style="height:410px"><img src="assets/p34_0.jpg" alt="مسابقة الشاعر الصغير" style="object-position:top"><figcaption>مسابقة الشاعر الصغير — النسخة السابقة</figcaption></figure>
+        <p class="small r">دعوة إلى كتابة قصيدة شعرية حول الحفاظ على نظافة المحيط (ص 34).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 12 FRIDAY 30 OCT ===== -->
+<section class="slide" data-t="slide">
+  <header class="head r">
+    <div class="eyebrow"><span class="num">06</span><span class="dot"></span><span>برنامج الدورة العاشرة</span></div>
+    <h2>الجمعة 30 أكتوبر — يوم الافتتاح</h2>
+    <div class="hrule"></div>
+  </header>
+  <div class="body">
+    <div class="stack" style="gap:16px">
+      <div class="cols" style="gap:22px">
+        <div class="card r">
+          <span class="tag">الصباح</span>
+          <ul class="list" style="gap:9px">
+            <li style="font-size:23px"><span class="tm">09:00</span> تنشيط ساحة الفنون وورش المدينة</li>
+            <li style="font-size:23px"><span class="tm">10:00</span> استقبال المشاركين وزيارة المعارض بدار الثقافة محمد المرزوقي</li>
+            <li style="font-size:23px"><span class="tm">11:00</span> زيارة دار صالح للفنون</li>
+          </ul>
+          <p class="small" style="margin-top:8px">المعرض «الألفة الشعبية» · معرض «منتوجات التمور» · معرض «عروض تذوّق التمور»</p>
+        </div>
+        <div class="card r">
+          <span class="tag">المساء</span>
+          <ul class="list" style="gap:9px">
+            <li style="font-size:23px"><span class="tm">18:00 – 19:00</span> مساء ببهو دار الثقافة: مع الشعراء «الحاج الودعاني وحمدي المحاجر» — ليبيا</li>
+            <li style="font-size:23px"><span class="tm">20:30 – 22:30</span> سهرة «أضواء من تراث الجنوب» — الفرقة «أبواب الحضارة» والفنانة أسماء سليم</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card r" style="border-color:rgba(189,143,62,.7);background:linear-gradient(140deg,#123b33,#1b5548);color:#f3ecda">
+        <span class="tag" style="color:var(--gold-l)">16:00 — الافتتاح الرسمي بسهرة الدورة العاشرة</span>
+        <div style="display:flex;gap:26px;flex-wrap:wrap;margin-top:6px">
+          <span class="chip" style="background:rgba(247,240,225,.08);border-color:rgba(230,194,124,.45);color:#f3ecda">كلمات الافتتاح</span>
+          <span class="chip" style="background:rgba(247,240,225,.08);border-color:rgba(230,194,124,.45);color:#f3ecda">تقديم المشاركين</span>
+          <span class="chip" style="background:rgba(247,240,225,.08);border-color:rgba(230,194,124,.45);color:#f3ecda">التتويج في مسابقة الشاعر الصغير</span>
+          <span class="chip" style="background:rgba(247,240,225,.08);border-color:rgba(230,194,124,.45);color:#f3ecda">الإعلان عن لجنة التحكيم</span>
+          <span class="chip" style="background:rgba(247,240,225,.08);border-color:rgba(230,194,124,.45);color:#f3ecda">انطلاق الجزء الأول من المسابقة الشعرية الدولية</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 13 SATURDAY 31 OCT ===== -->
+<section class="slide" data-t="flip">
+  <header class="head r">
+    <div class="eyebrow"><span class="num">06</span><span class="dot"></span><span>برنامج الدورة العاشرة</span></div>
+    <h2>السبت 31 أكتوبر — يوم الفكر والشعر</h2>
+    <div class="hrule"></div>
+  </header>
+  <div class="body">
+    <div class="cols">
+      <div class="stack" style="gap:14px">
+        <div class="card r" style="padding:20px 26px">
+          <span class="tag">الندوة الفكرية · 09:30 · دار المسرح بدوز</span>
+          <h3 style="font-size:33px">«الذكاء الاصطناعي والإبداع الإنساني: الحدود والآفاق»</h3>
+          <p style="font-size:22px">ندوة علمية بمشاركة نخبة من الأساتذة والباحثين.</p>
+        </div>
+        <div class="card r" style="padding:20px 26px">
+          <span class="tag">لقاء مفتوح · 18:00 – 18:45</span>
+          <h3 style="font-size:33px">مع الشاعر الدكتور إدريس المرابط — المغرب</h3>
+          <p style="font-size:22px">يدير اللقاء الإعلامي عز الدين بن محمود — الإذاعة الوطنية.</p>
+        </div>
+        <div class="card r" style="padding:20px 26px">
+          <span class="tag">مساءً · 20:00 · دار الثقافة محمد المرزوقي بدوز</span>
+          <h3 style="font-size:33px">سهرة النجوم</h3>
+          <p style="font-size:22px">أمسية شعرية كبرى.</p>
+        </div>
+      </div>
+      <div class="stack">
+        <div class="card r">
+          <span class="tag">البرنامج النهاري</span>
+          <ul class="list" style="gap:8px">
+            <li style="font-size:22px"><span class="tm">09:15</span> تواصل المعارض بدار الثقافة محمد المرزوقي بدوز</li>
+            <li style="font-size:22px"><span class="tm">11:30</span> زيارة متحف الصحراء بدوز</li>
+            <li style="font-size:22px"><span class="tm">16:00</span> انطلاق الجزء الثاني والأخير من المسابقة الشعرية الدولية</li>
+          </ul>
+        </div>
+        <div class="chips r">
+          <span class="chip">معرض «الألفة الشعبية»</span>
+          <span class="chip">معرض منتوجات التمور</span>
+          <span class="chip">معرض «فحص وتذوّق»</span>
+          <span class="chip">معرض الصناعات التقليدية</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 14 SUNDAY 01 NOV ===== -->
+<section class="slide" data-t="rise">
+  <header class="head r">
+    <div class="eyebrow"><span class="num">06</span><span class="dot"></span><span>برنامج الدورة العاشرة</span></div>
+    <h2>الأحد 01 نوفمبر — يوم الاختتام</h2>
+    <div class="hrule"></div>
+  </header>
+  <div class="body">
+    <div class="cols">
+      <div class="stack">
+        <ul class="list r" style="gap:20px">
+          <li><span class="tm">09:15</span> <b>تواصل المعارض</b> بدار الثقافة محمد المرزوقي بدوز — دار نافع للضيافة والترفيه بدوز</li>
+          <li><span class="tm">10:00</span> <b>قراءات شعرية</b></li>
+          <li><span class="tm">11:00</span> <b>تكريم المشاركين</b></li>
+          <li><span class="tm">11:45</span> <b>الإعلان عن نتائج المسابقة الشعرية الدولية وتكريم الفائزين</b></li>
+          <li><span class="tm">12:30</span> <b>اختتام الدورة</b></li>
+        </ul>
+      </div>
+      <div class="stack">
+        <div class="ph r" style="height:340px"><img src="assets/p43_0.jpg" alt="تكريم وتوزيع الهدايا على الناشئة"><figcaption>من أنشطة المهرجان الموجّهة للناشئة</figcaption></div>
+        <div class="card r">
+          <span class="tag">الحصيلة</span>
+          <p>خمسة أيام من الشعر والتراث: استضافة شعراء وباحثين، معارض متنوعة، ندوة علمية، ومسابقات تُوَّج فيها الفائزون في ختام الدورة.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 15 CONFERENCE ===== -->
+<section class="slide dark" data-t="zoom">
+  <header class="head r">
+    <div class="eyebrow"><span class="num">06</span><span class="dot"></span><span>الندوة الفكرية · السبت 31 أكتوبر 2026 · 09:30 · دار المسرح بدوز</span></div>
+    <h2>الذكاء الاصطناعي والإبداع الإنساني: الحدود والآفاق</h2>
+    <div class="hrule"></div>
+  </header>
+  <div class="body">
+    <div class="cols c60">
+      <div class="stack">
+        <p class="lead r">تنظّم جمعية «شموع» ضمن الدورة العاشرة لمهرجان دوز الدولي للشعر الشعبي ندوة فكرية علمية، تجمع نخبة من الأساتذة والباحثين لتسليط الضوء على علاقة الذكاء الاصطناعي بالإبداع الثقافي.</p>
+        <div class="card r">
+          <span class="tag" style="color:var(--gold-l)">المحاور</span>
+          <ul class="list">
+            <li>الآثار المتوقعة للذكاء الاصطناعي على الإبداع الثقافي</li>
+            <li>الحدود الأخلاقية والقانونية لاستخدامه في الإبداع</li>
+            <li>توظيف الذكاء الاصطناعي في خدمة الثقافة الشعبية والتراث</li>
+          </ul>
+        </div>
+      </div>
+      <div class="stack">
+        <div class="card r" style="display:flex;flex-direction:column;gap:14px">
+          <div><span class="numbadge">الزمان</span> <span style="font-size:23px;margin-right:10px">السبت 31 أكتوبر 2026 — 09:30</span></div>
+          <div><span class="numbadge">المكان</span> <span style="font-size:23px;margin-right:10px">دار المسرح بدوز</span></div>
+          <div><span class="numbadge">الجمهور</span> <span style="font-size:23px;margin-right:10px">أساتذة وباحثون وشعراء ومهتمّون</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 16 COMPETITIONS & TRIBUTE ===== -->
+<section class="slide" data-t="slide">
+  <header class="head r">
+    <div class="eyebrow"><span class="num">06</span><span class="dot"></span><span>المسابقات والتكريم</span></div>
+    <h2>مسابقة دولية وجيل جديد من الشعراء</h2>
+    <div class="hrule"></div>
+  </header>
+  <div class="body">
+    <div class="cols">
+      <div class="stack">
+        <div class="card r">
+          <span class="tag">المسابقة الشعرية الدولية</span>
+          <h3>الجزء الأول — 30 أكتوبر · الجزء الثاني — 31 أكتوبر</h3>
+          <p>انطلاق الجزء الأول في افتتاح الدورة على الساعة 16:30، ثم الجزء الثاني والأخير على الساعة 16:00 من اليوم الموالي، مع الإعلان عن النتائج وتكريم الفائزين يوم 01 نوفمبر على الساعة 11:45.</p>
+        </div>
+        <div class="card r">
+          <span class="tag">للناشئة</span>
+          <h3>مسابقة الشاعر الصغير ومسابقة الرسم</h3>
+          <p>«الشاعر الصغير» حول النظافة والعناية بالبيئة، و«الرسم» حول الوقاية من السلوكيات المحفوفة بالمخاطر — 28 أكتوبر، 09:30.</p>
+        </div>
+      </div>
+      <div class="stack">
+        <div class="ph r" style="height:300px"><img src="assets/p27_0.jpg" alt="البرنامج" style="object-position:right center"><figcaption>من البرنامج الرسمي للدورة العاشرة</figcaption></div>
+        <div class="card r">
+          <span class="tag">التكريم</span>
+          <p>تكريم المشاركين في المسابقة الشعرية الدولية بمناسبة الدورة العاشرة، وتوزيع الشهادات والهدايا (ص 43 – 46).</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 17 MEDIA COVERAGE ===== -->
+<section class="slide" data-t="flip">
+  <header class="head r">
+    <div class="eyebrow"><span class="num">06</span><span class="dot"></span><span>التغطية الإعلامية</span></div>
+    <h2>المهرجان في الإعلام</h2>
+    <div class="hrule"></div>
+  </header>
+  <div class="body">
+    <div class="cols">
+      <div class="stack">
+        <ul class="list r">
+          <li><b>الصحافة المكتوبة:</b> تغطية وتقارير في جريدة <span class="ltr" style="font-family:'Inter',sans-serif">Le Temps</span> (8 أكتوبر 2026) تحت عنوان «A Douz, la poésie se transmet de génération en génération»</li>
+          <li><b>التلفزة:</b> استضافة الجمعية في برنامج «النجمة» مع الإعلامية إيناس حراثي</li>
+          <li><b>الإذاعة:</b> لقاءات وإطلالات مع أعضاء الجمعية والشعراء الضيوف</li>
+          <li><b>الصحافة الرقمية:</b> صفحات الجمعية على فيسبوك ويوتيوب</li>
+        </ul>
+      </div>
+      <div class="gallery">
+        <figure class="ph r" style="height:250px"><img src="assets/p58_0.jpg" alt="مقال Le Temps" style="object-fit:cover;object-position:center"><figcaption>Le Temps — 8 أكتوبر 2026</figcaption></figure>
+        <figure class="ph r" style="height:250px;object-fit:contain"><img src="assets/p53_0.jpg" alt="النجمة مع إيناس حراثي" style="object-fit:contain;background:#fff"><figcaption>برنامج «النجمة» — الإعلامية إيناس حراثي</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 18 CERTIFICATE ===== -->
+<section class="slide dark" data-t="rise">
+  <header class="head r">
+    <div class="eyebrow"><span class="num">06</span><span class="dot"></span><span>شهادة في إطار الدورة العاشرة</span></div>
+    <h2>شهادة إنجاز وتقدير</h2>
+    <div class="hrule"></div>
+  </header>
+  <div class="body">
+    <div class="cols">
+      <div class="stack">
+        <div class="card papercard r" style="padding:36px 40px">
+          <div style="display:flex;align-items:center;gap:18px;margin-bottom:14px">
+            <div class="hex" style="width:70px;height:70px"><img src="assets/logo.png" alt=""></div>
+            <div>
+              <span class="tag" style="margin:0;color:var(--clay)">الجمهورية التونسية · المندوبية الجهوية للشؤون الثقافية بقبلي</span>
+              <h3 style="font-size:44px;margin:2px 0 0">شهادة تقدير</h3>
+            </div>
+          </div>
+          <p style="font-size:24px;line-height:1.9">تُسلَّم هذه الشهادة إلى <b>جمعية مهرجان دوز الدولي للشعر الشعبي «شموع»</b> تقديرًا لجهودها في إنجاح الدورة العاشرة للمهرجان، ومساهمتها في إشعاع المشهد الثقافي بالجهة.</p>
+          <div class="chips" style="margin-top:18px">
+            <span class="chip"><b>16</b> نوفمبر 2026</span>
+            <span class="chip">قبلي</span>
+            <span class="chip">العدد <span class="ltr">656/2026</span></span>
+          </div>
+        </div>
+      </div>
+      <div class="stack">
+        <div class="card r">
+          <span class="tag">الاعتراف</span>
+          <h3>تثمين رسمي من المندوبية الجهوية</h3>
+          <p>وثّق الملف مراسلات وشهادات تثمين صادرة عن المندوبية الجهوية للشؤون الثقافية بقبلي بعد ختام الدورة العاشرة.</p>
+        </div>
+        <div class="card r">
+          <span class="tag">المرجع</span>
+          <h3>خواتم الدورة</h3>
+          <p>شهادات الشكر وتقارير الإنجاز ترد في القسم الأخير من ملف الدورة العاشرة (ص 47 – 60).</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 19 HALF CENTURY ===== -->
+<section class="slide" data-t="slide">
+  <header class="head r">
+    <div class="eyebrow"><span class="num">07</span><span class="dot"></span><span>احتفالية النصف قرن من الشعر · 28 نوفمبر 2026</span></div>
+    <h2>البشير عبد العظيم — مئوية الشاعر</h2>
+    <div class="hrule"></div>
+  </header>
+  <div class="body">
+    <div class="cols c60">
+      <div class="stack">
+        <p class="lead r">احتفالية «النصف قرن من الشعر» تکريمًا لـ<b>الشاعر البشير عبد العظيم</b> (1921 – 1977)، يوم <b>السبت 28 نوفمبر 2026</b> بدار الثقافة محمد المرزوقي بدوز.</p>
+        <ul class="list r">
+          <li><span class="tm">08:30 – 11:30</span> <b>الندوة الفكرية:</b> «قراءات في شعر البشير عبد العظيم» — معرض وثائقي، الموقع الرسمي للشاعر، فيلم وثائقي، ثم مداخلات</li>
+          <li><span class="tm">12:30</span> <b>اختتام الفترة الصباحية</b></li>
+          <li><span class="tm">16:00 · 20:30</span> <b>الفترة المسائية:</b> انطلاق المسابقة الشعرية وعرض فني</li>
+        </ul>
+        <p class="small r">محور الندوة: «قراءات في شعر البشير عبد العظيم» (ص 61 – 70).</p>
+      </div>
+      <div class="stack">
+        <figure class="ph r" style="height:380px"><img src="assets/p61_0.jpg" alt="برنامج احتفالية النصف قرن من الشعر" style="object-position:center"><figcaption>برنامج الاحتفالية — 28 نوفمبر 2026</figcaption></figure>
+        <div class="chips r">
+          <span class="chip"><span class="ltr">1921 – 1977</span> الشاعر البشير عبد العظيم</span>
+          <span class="chip">«النصف قرن من الشعر»</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 20 PUBLICATIONS ===== -->
+<section class="slide" data-t="zoom">
+  <header class="head r">
+    <div class="eyebrow"><span class="num">08</span><span class="dot"></span><span>إصدارات الجمعية</span></div>
+    <h2>الكلمة تُطبع: كتابٌ ومجلة</h2>
+    <div class="hrule"></div>
+  </header>
+  <div class="body">
+    <div class="cols">
+      <div class="stack">
+        <figure class="ph r" style="height:430px"><img src="assets/p71_0.jpg" alt="كتاب حضور الواحة والنخلة" style="object-position:center"><figcaption>«حضور الواحة والنخلة في الموروث المادي واللامادي»</figcaption></figure>
+        <p class="small r">أعمال الندوة العلمية 2024 — إعداد: حسن مبارك — Khraief Editions.</p>
+      </div>
+      <div class="stack">
+        <div class="card r">
+          <span class="tag">إصدار جديد · جانفي 2027</span>
+          <h3>مجلة «شموع» — العدد 01</h3>
+          <p>مجلة فصلية ثقافية دورية تُعنى بالتراث الشعبي بتونس، تصدرها الجمعية، ومعها رخصة الإصدار وقواعد النشر للنشر فيها.</p>
+        </div>
+        <figure class="ph r" style="height:300px"><img src="assets/p73_0.jpg" alt="مجلة شموع" style="object-position:center"><figcaption>مجلة «شموع» — العدد 01 · جانفي 2027</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 21 CLOSING ===== -->
+<section class="slide dark" data-t="flip">
+  <div class="arch" style="inset:0">
+    <svg width="1600" height="900" viewBox="0 0 1600 900" fill="none">
+      <g stroke="#e6c27c" stroke-width="1.4">
+        <path d="M800 60 C 1000 60 1170 220 1170 440 L1170 900"/>
+        <path d="M800 60 C 600 60 430 220 430 440 L430 900"/>
+        <path d="M800 130 C 950 130 1090 260 1090 450 L1090 900"/>
+        <path d="M800 130 C 650 130 510 260 510 450 L510 900"/>
+      </g>
+    </svg>
+  </div>
+  <header class="head r" style="text-align:center;margin-bottom:26px">
+    <div class="eyebrow" style="justify-content:center"><span class="num">08</span><span class="dot"></span><span>تواصلوا معنا</span></div>
+    <h2 style="font-size:80px">شموع… والشعر يبقى</h2>
+  </header>
+  <div class="body" style="justify-content:center">
+    <div class="contact r" style="margin-bottom:26px">
+      <div class="card"><span class="tag">البريد الإلكتروني</span><p class="ltr" style="text-align:right">fidouz@gmail.com</p></div>
+      <div class="card"><span class="tag">البريد الإلكتروني</span><p class="ltr" style="text-align:right">choumouaapoesie@gmail.com</p></div>
+      <div class="card"><span class="tag">الهاتف</span><p class="ltr" style="text-align:right">93415416</p></div>
+      <div class="card"><span class="tag">فيسبوك</span><p>جمعية مهرجان دوز الدولي للشعر الشعبي</p></div>
+      <div class="card"><span class="tag">يوتيوب</span><p class="ltr" style="text-align:right;font-size:19px">youtube.com/@festivalpoesie6245</p></div>
+      <div class="card"><span class="tag">العنوان</span><p>ص.ب 147 — دوز 4260 · تونس</p></div>
+    </div>
+    <div class="chips r" style="justify-content:center">
+      <span class="chip" style="background:rgba(247,240,225,.08);border-color:rgba(230,194,124,.45);color:#f3ecda">ملف الأنشطة والإصدارات</span>
+      <span class="chip" style="background:rgba(247,240,225,.08);border-color:rgba(230,194,124,.45);color:#f3ecda">75 صفحة</span>
+      <span class="chip" style="background:rgba(247,240,225,.08);border-color:rgba(230,194,124,.45);color:#f3ecda">2024 — 2027</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HUD ===== -->
+<div class="hud" id="hud">
+  <div class="progress"><i id="pbar"></i></div>
+  <div class="botbar">
+    <div class="brand"><b>شموع</b><span>ملف الأنشطة والإصدارات · 2024 — 2027</span></div>
+    <div class="nav">
+      <a class="nbtn tofull" href="index.html" title="النسخة الكاملة · 75 صفحة" aria-label="النسخة الكاملة 75 صفحة">75</a>
+      <button class="nbtn" id="prev" aria-label="السابق">‹</button>
+      <span class="counter"><b id="cur">01</b> / <span id="tot">21</span></span>
+      <button class="nbtn" id="next" aria-label="التالي">›</button>
+      <span class="auto">
+        <span class="endbadge" id="endbadge" hidden>النهاية</span>
+        <button class="autobtn" id="auto" aria-label="إيقاف مؤقت" title="إيقاف مؤقت">
+          <svg class="ring" viewBox="0 0 58 58" aria-hidden="true"><circle class="ring-bg" cx="29" cy="29" r="26"/><circle class="ring-fg" id="ringfg" cx="29" cy="29" r="26" pathLength="100" stroke-dasharray="100" stroke-dashoffset="0"/></svg>
+          <span class="disc">
+            <svg class="i-pause" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2" width="3.6" height="12" rx="1"/><rect x="9.4" y="2" width="3.6" height="12" rx="1"/></svg>
+            <svg class="i-play" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.2v11.6c0 .8.9 1.3 1.6.9l9-5.8c.6-.4.6-1.4 0-1.8l-9-5.8C4.9.9 4 1.4 4 2.2z"/></svg>
+            <svg class="i-replay" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>
+          </span>
+        </button>
+      </span>
+    </div>
+  </div>
+</div>
+
+</div><!-- /stage -->
+</div><!-- /viewport -->
+
+<script>
+(function(){
+  var stage=document.getElementById('stage');
+  var slides=[].slice.call(document.querySelectorAll('.slide'));
+  var hud=document.getElementById('hud');
+  var pbar=document.getElementById('pbar');
+  var cur=document.getElementById('cur');
+  var tot=document.getElementById('tot');
+  var idx=0, n=slides.length;
+  tot.textContent=String(n).padStart(2,'0');
+
+  function pad(x){return String(x).padStart(2,'0')}
+  function fit(){
+    var s=Math.min(window.innerWidth/1600, window.innerHeight/900);
+    document.documentElement.style.setProperty('--s',s);
+  }
+  window.addEventListener('resize',fit); fit();
+
+  function prep(slide){
+    var els=[].slice.call(slide.querySelectorAll('.r'));
+    els.forEach(function(el,i){
+      el.style.transitionDelay=(0.16+i*0.075)+'s';
+    });
+  }
+  function unprep(slide){
+    [].slice.call(slide.querySelectorAll('.r')).forEach(function(el){
+      el.style.transitionDelay='0s';
+    });
+  }
+  function go(i){
+    if(i<0||i>=n||i===idx&&slides[i].classList.contains('active')) return;
+    idx=i;
+    slides.forEach(function(s,k){
+      if(k===i){ s.classList.remove('prev'); prep(s); s.classList.add('active'); }
+      else{
+        if(s.classList.contains('active')) { s.classList.remove('active'); unprep(s); }
+        s.classList.toggle('prev', k<i);
+      }
+    });
+    pbar.style.width=((i+1)/n*100)+'%';
+    cur.textContent=pad(i+1);
+    hud.classList.toggle('darkmode', slides[i].classList.contains('dark'));
+    if(history.replaceState) history.replaceState(null,'','#'+(i+1));
+    startTimer();
+  }
+  function next(){ if(idx<n-1) go(idx+1); }
+  function prev(){ if(idx>0) go(idx-1); }
+
+  document.getElementById('next').addEventListener('click',function(e){e.stopPropagation();next();});
+  document.getElementById('prev').addEventListener('click',function(e){e.stopPropagation();prev();});
+
+  /* ===== auto-slide countdown ===== */
+  var autoBtn=document.getElementById('auto');
+  var ringfg=document.getElementById('ringfg');
+  var endBadge=document.getElementById('endbadge');
+  var AUTO_BASE=10, AUTO_MAX=28, AUTO_PER_WORDS=15; // seconds = 10 + 1s per 15 words, cap 28s, min 10s
+  var autoOn=true, timer={total:0,rem:0,running:false}, lastTime=0;
+
+  function slideSeconds(slide){
+    var words=(slide.textContent||'').trim().split(/\s+/).filter(Boolean).length;
+    var sec=AUTO_BASE+words/AUTO_PER_WORDS;
+    if(sec<AUTO_BASE) sec=AUTO_BASE;
+    if(sec>AUTO_MAX) sec=AUTO_MAX;
+    return Math.round(sec);
+  }
+  function paintRing(){
+    ringfg.style.strokeDashoffset = timer.total>0 ? (100*(1-timer.rem/timer.total)).toFixed(2) : '100';
+  }
+  function updateAutoUI(){
+    var isEnd=idx>=n-1;
+    autoBtn.classList.toggle('end',isEnd);
+    autoBtn.classList.toggle('paused',!isEnd && !autoOn);
+    endBadge.hidden=!isEnd;
+    var label=isEnd ? 'إعادة من البداية' : (autoOn ? 'إيقاف مؤقت' : 'تشغيل');
+    autoBtn.setAttribute('aria-label',label);
+    autoBtn.title=label;
+  }
+  function startTimer(){
+    lastTime=0;
+    if(idx>=n-1){
+      timer.total=0; timer.rem=0; timer.running=false;
+      paintRing(); updateAutoUI(); return;
+    }
+    timer.total=slideSeconds(slides[idx])*1000;
+    timer.rem=timer.total; timer.running=true;
+    paintRing(); updateAutoUI();
+  }
+  function advance(){
+    if(idx<n-1) go(idx+1);
+    else { timer.running=false; paintRing(); updateAutoUI(); }
+  }
+  function togglePause(){
+    if(idx>=n-1) return;
+    autoOn=!autoOn; lastTime=0; updateAutoUI();
+  }
+  autoBtn.addEventListener('click',function(e){
+    e.stopPropagation();
+    if(idx>=n-1){ autoOn=true; go(0); return; }
+    togglePause();
+  });
+  function tick(ts){
+    requestAnimationFrame(tick);
+    if(!timer.running){ lastTime=0; return; }
+    if(!autoOn || document.hidden){ lastTime=0; return; }
+    if(!lastTime){ lastTime=ts; return; }
+    var dt=Math.min(250, ts-lastTime); lastTime=ts;
+    timer.rem=Math.max(0, timer.rem-dt);
+    paintRing();
+    if(timer.rem<=0) advance();
+  }
+  requestAnimationFrame(tick);
+
+  var vp=document.getElementById('viewport');
+  var lastSwipe=0;
+  vp.addEventListener('click',function(e){
+    if(e.target.closest('button')||e.target.closest('a')) return;
+    if(Date.now()-lastSwipe<700) return;
+    next();
+  });
+
+  document.addEventListener('keydown',function(e){
+    var k=e.key;
+    if(k==='ArrowRight'||k==='ArrowDown'||k===' '||k==='PageDown'||k==='Enter'){ e.preventDefault(); next(); }
+    else if(k==='ArrowLeft'||k==='ArrowUp'||k==='PageUp'||k==='Backspace'){ e.preventDefault(); prev(); }
+    else if(k==='Home'){ e.preventDefault(); go(0); }
+    else if(k==='End'){ e.preventDefault(); go(n-1); }
+    else if((k==='p'||k==='P') && !e.ctrlKey && !e.metaKey && !e.altKey){ e.preventDefault(); togglePause(); }
+  });
+
+  // touch swipe
+  var tx=0,ty=0,tm=false;
+  vp.addEventListener('touchstart',function(e){ var t=e.changedTouches[0]; tx=t.clientX; ty=t.clientY; tm=true; },{passive:true});
+  vp.addEventListener('touchend',function(e){
+    if(!tm) return; tm=false;
+    var t=e.changedTouches[0]; var dx=t.clientX-tx, dy=t.clientY-ty;
+    if(Math.abs(dx)>55 && Math.abs(dx)>Math.abs(dy)){ lastSwipe=Date.now(); if(dx<0) next(); else prev(); }
+  },{passive:true});
+
+  // start from hash
+  var h=parseInt((location.hash||'').replace('#',''),10);
+  if(!(h>=1&&h<=n)) h=1;
+  idx=h-1;
+  slides.forEach(function(s,k){ s.classList.toggle('prev',k<idx); });
+  prep(slides[idx]);
+  requestAnimationFrame(function(){ requestAnimationFrame(function(){
+    slides[idx].classList.add('active');
+    pbar.style.width=(h/n*100)+'%';
+    cur.textContent=pad(h);
+    hud.classList.toggle('darkmode', slides[idx].classList.contains('dark'));
+    startTimer();
+  });});
+})();
+</script>
+</body>
+</html>
